@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tieout: annual reports to tied-out Excel</title>
+  <meta name="description" content="Tieout reads a company's annual report, pulls the key figures into Excel and proves every one: it must appear on the page it cites, and the accounting has to add up.">
+  <meta property="og:title" content="Tieout: every figure tied to the page it came from">
+  <meta property="og:description" content="LLM extraction of financial statements with page-level grounding, accounting checks and evals on real Austrian annual reports.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#demo">Skip to the demo</a>
+
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#" aria-label="Tieout home">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13.5l4.2 4.2L20 6" /></svg>
+        Tieout
+      </a>
+      <nav class="top-nav" aria-label="Sections">
+        <a href="#scorecard">Results</a>
+        <a href="#method">How it works</a>
+        <a href="#downloads">Downloads</a>
+        <a class="gh" href="https://github.com/joaquin-codes/tieout">Code on GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <h1 id="hero-title">Every figure tied to the page it came from.</h1>
+      <p class="lede">Tieout reads a company's annual report, pulls the key figures into Excel and proves each one. A figure only counts if it appears on the page it cites, and the accounting has to add up. Below: four real Austrian annual reports, checked line by line.</p>
+    </section>
+
+    <section id="demo" class="demo wrap" aria-label="Interactive tie-out">
+      <div class="demo-bar">
+        <div class="company-tabs" role="tablist" aria-label="Annual report"></div>
+        <div class="statement-tabs" role="tablist" aria-label="Statement"></div>
+      </div>
+
+      <div class="demo-grid">
+        <figure class="sheet" aria-label="Source page from the annual report">
+          <figcaption class="sheet-head">
+            <span class="sheet-file"></span>
+            <span class="sheet-page"></span>
+          </figcaption>
+          <div class="sheet-body" tabindex="0"></div>
+        </figure>
+
+        <div class="ledger">
+          <table class="figures">
+            <caption class="visually-hidden">Extracted figures</caption>
+            <thead>
+              <tr><th scope="col">Line item</th><th scope="col" class="num cy"></th><th scope="col" class="num py"></th><th scope="col" class="pg">Page</th><th scope="col" class="tk"><span class="visually-hidden">Tie-out</span></th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+          <p class="ledger-note"></p>
+        </div>
+      </div>
+
+      <dl class="run-facts"></dl>
+
+      <details class="checks">
+        <summary>See every check for this report</summary>
+        <ul class="check-list"></ul>
+      </details>
+    </section>
+
+    <section id="scorecard" class="scorecard wrap" aria-labelledby="score-title">
+      <div class="section-head">
+        <h2 id="score-title">Scored against figures checked by hand</h2>
+        <p class="section-lede"></p>
+      </div>
+      <div class="table-scroll">
+        <table class="score">
+          <thead>
+            <tr>
+              <th scope="col">Annual report</th>
+              <th scope="col" class="num">Pages</th>
+              <th scope="col" class="num">Figures exactly right</th>
+              <th scope="col" class="num">Found on cited page</th>
+              <th scope="col" class="num">Checks passed</th>
+              <th scope="col" class="num">Model calls</th>
+              <th scope="col" class="num">Model time</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+          <tfoot></tfoot>
+        </table>
+      </div>
+      <p class="fine">Hand-checked means each figure was read off the statement pages and the totals were confirmed to add up. A figure is right only if it matches to the last printed digit. CI replays the recorded model answers on every commit, so a code change that breaks a single figure fails the build.</p>
+    </section>
+
+    <section id="method" class="method wrap" aria-labelledby="method-title">
+      <div class="section-head">
+        <h2 id="method-title">How it works</h2>
+        <p class="section-lede">The model reads and copies. Python does everything that can be checked.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Find the statements</h3>
+          <p>Every page is scored for statement titles, typical line items and rows of figures, and tables of contents and notes are penalised. Only the winning pages go to the model, so a 300-page report becomes about six pages of input.</p>
+          <p class="step-proof" data-proof="locate"></p>
+        </li>
+        <li>
+          <h3>Copy, don't compute</h3>
+          <p>A forced tool call returns each figure exactly as printed, with its row label and page. The model never converts units, flips signs or adds anything up. That happens in code, where it can be tested.</p>
+          <p class="step-proof" data-proof="extract"></p>
+        </li>
+        <li>
+          <h3>Tie out every number</h3>
+          <p>Each figure has to appear on the page it cites. Then the accounting has to hold: assets equal equity plus liabilities, profit before tax plus tax equals profit after tax, revenue minus cost of sales equals gross profit.</p>
+          <p class="step-proof" data-proof="checks"></p>
+        </li>
+        <li>
+          <h3>Fix it once, or flag it</h3>
+          <p>If a check fails, the model gets one more try with the exact problems listed. The better answer wins. Anything still wrong is marked for review instead of slipping through.</p>
+          <p class="step-proof" data-proof="repair"></p>
+        </li>
+        <li>
+          <h3>Hand over a real workbook</h3>
+          <p>The Excel file has live formulas for margins and growth, the source line in a comment on every figure, and the full trail of sources and checks on their own sheets.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="downloads" class="downloads wrap" aria-labelledby="dl-title">
+      <div class="section-head">
+        <h2 id="dl-title">Open the workbooks</h2>
+        <p class="section-lede">Exactly what the tool produced, untouched.</p>
+      </div>
+      <ul class="dl-list"></ul>
+      <div class="try">
+        <h3>Run it yourself</h3>
+        <p>No API key needed for the demo: it replays a recorded model answer on a sample report.</p>
+<pre><code>git clone https://github.com/joaquin-codes/tieout && cd tieout
+uv run tieout extract tests/fixtures/example-annual-report.pdf \
+  --replay tests/fixtures/recordings -o example.xlsx
+
+# Your own report, with a free Gemini key in .env
+uv run tieout extract annual-report.pdf -o figures.xlsx</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-inner">
+      <p>Built by <strong>Joaquin Rodriguez</strong> in Vienna, with Claude Code as pair programmer. Python, Gemini or Claude, and a lot of annual reports.</p>
+      <p class="foot-links"><a href="https://github.com/joaquin-codes/tieout">GitHub</a> <a href="https://linkedin.com/in/joaquin-codes">LinkedIn</a></p>
+      <p class="fine">Figures are extracted automatically from the companies' published annual reports and may contain errors. Not investment advice.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" type="module"></script>
+</body>
+</html>

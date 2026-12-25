@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+
+# Secrets stay on your machine
+.env
+.env.*
+
+# Annual report PDFs are not redistributed (see evals/reports.yaml for sources)
+reports/
+*.pdf
+!tests/fixtures/*.pdf
+
+# Local outputs
+/*.xlsx
+.firebase/
+firebase-debug.log
+.DS_Store

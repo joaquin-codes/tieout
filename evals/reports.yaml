@@ -1,0 +1,34 @@
+# Reports in the eval set. PDFs are not redistributed: download them into reports/ (tieout eval --reports).
+reports:
+- slug: wienerberger-2025
+  company: Wienerberger AG
+  short: Wienerberger
+  sector: Building materials
+  file: wienerberger-2025.pdf
+  url: https://annualreport.wienerberger.com/2025/_assets/downloads/entire-wb-ar25.pdf?h=ZfVgaYxt
+  sha256: 65f560698c6d40c92cf9316f1b5d80d70eb4fded74860c7692615e9fe635a6e0
+  note: Full annual report. Condensed statements in the management report are decoys; figures in whole EUR millions.
+- slug: andritz-2025
+  company: ANDRITZ AG
+  short: ANDRITZ
+  sector: Industrial machinery
+  file: andritz-2025.pdf
+  url: https://www.andritz.com/resource/blob/689114/6715754fcdb5a08fb20331cc2fa78ee2/andritz-financial-report-2025-data.pdf
+  sha256: 3e924c6d1446267f256593fefa36a56c7006424a29763dcf688bd898be9c7e52
+  note: 'Nature-of-expense income statement: no cost of sales or gross profit line.'
+- slug: lenzing-2025
+  company: Lenzing AG
+  short: Lenzing
+  sector: Fibres
+  file: lenzing-2025.pdf
+  url: https://a.storyblok.com/f/306166/x/624fb64448/gnb_2025_en.pdf
+  sha256: a73cfd95bb07c03d2718561ab4bb78a5daa112bae6b344821825231101eb6066
+  note: EUR thousand, a net loss in both years, negatives in parentheses.
+- slug: palfinger-2025
+  company: PALFINGER AG
+  short: PALFINGER
+  sector: Lifting solutions
+  file: palfinger-2025.pdf
+  url: https://palfinger.com/content/dam/palfinger/emea/germany,/investoren/20260303/en/PALFINGER%20Annual%20Report%202025.pdf
+  sha256: 78fe7adf1e92a64cf0b5d5bf9a65a0d85a4ecdbb62c72a7412a2529ae78b5db6
+  note: 'Hardest case: prior year printed first, unlabelled subtotals, digits hidden in a symbol font.'

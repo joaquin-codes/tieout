@@ -77,6 +77,7 @@ ITEMS: dict[str, tuple[str, ...]] = {
 
 # Signals that a page talks *about* the statements rather than being one.
 NEGATIVE: tuple[tuple[str, float], ...] = (
+    ("condensed", 3.5),  # summary versions in the management report
     ("table of contents", 3.0),
     ("contents", 1.0),
     ("key figures", 1.5),
@@ -88,6 +89,13 @@ NEGATIVE: tuple[tuple[str, float], ...] = (
     ("audit opinion", 2.0),
     ("segment", 0.8),
     ("quarter", 0.8),
+)
+
+# Statements that often sit right after a primary statement but are not part of it.
+NOT_A_CONTINUATION: tuple[str, ...] = (
+    "comprehensive income",
+    "changes in equity",
+    "notes to the",
 )
 
 _NUMBER = re.compile(r"\(?-?\d{1,3}(?:[.,]\d{3})*(?:[.,]\d+)?\)?")
@@ -170,9 +178,14 @@ def score_page(page: Page, statement: str) -> PageScore:
     words = len(flat.split())
     if words > 900:
         score -= 1.5
-    other_top = any(t in head for other, titles in TITLES.items() if other != statement for t in titles)
+    # Is this page visibly a *different* statement? Judged on its first lines only.
+    first_lines = " ".join(ln.strip().lower() for ln in page.text.splitlines()[:8] if ln.strip())
+    first_lines = _WS.sub(" ", first_lines)
+    own_title = any(t in first_lines for t in TITLES[statement])
+    other_title = any(t in first_lines for other, ts in TITLES.items() if other != statement for t in ts)
+    different = any(t in first_lines for t in NOT_A_CONTINUATION) or (other_title and not own_title)
     return PageScore(page=page.number, score=score, reasons=reasons, hits=len(hits), density=density,
-                     other_title_on_top=other_top and not title)
+                     other_title_on_top=different)
 
 
 def locate(doc: Document, max_pages_per_statement: int = 2) -> list[Location]:

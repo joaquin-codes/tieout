@@ -22,13 +22,15 @@ def test_every_field_is_required_in_the_tool():
 
 def test_extraction_normalises_sloppy_model_output():
     ext = Extraction.model_validate({
-        "company": "X AG", "fiscal_year": 2025, "currency": "€", "unit": "EUR thousand",
+        "company": "X AG", "fiscal_year": "Jan-Dec 2025", "prior_year": "20241", "currency": "€",
+        "unit": "EUR thousand",
         "figures": {"revenue": {"row_label": " Revenue ", "page": "12", "current": "1,000", "prior": ""},
                     "made_up_field": {"current": "1"}},
     })
     assert ext.unit == "thousands"
     assert ext.currency == "EUR"
     assert ext.fiscal_year == "2025"
+    assert ext.prior_year == "2024"  # footnote mark stripped
     assert ext.figures["revenue"].page == 12
     assert ext.figures["revenue"].prior is None
     assert set(ext.figures) == set(FIELD_KEYS)  # unknown keys dropped, missing ones filled

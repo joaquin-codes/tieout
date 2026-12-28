@@ -125,3 +125,18 @@ def test_record_then_replay(tmp_path):
     with pytest.raises(ProviderError, match="No recording"):
         ReplayProvider(tmp_path, "gemini", "gemini-flash-latest").call_tool(
             system="s", user="u", tool=TOOL, cache_key="doc|v1|attempt2")
+
+
+def test_gemini_falls_back_when_the_latest_alias_is_missing():
+    asked = []
+
+    def handler(request):
+        asked.append(request.url.path.rsplit("/", 1)[-1])
+        if "flash-latest" in request.url.path:
+            return httpx.Response(404, json={"error": {"message": "model not found"}})
+        return httpx.Response(200, json={"candidates": [{"content": {"parts": [{"functionCall": {"args": {"ok": 1}}}]}}]})
+
+    provider = GeminiProvider("k", client=mock_client(handler))
+    result = provider.call_tool(system="s", user="u", tool=TOOL)
+    assert asked == ["gemini-flash-latest:generateContent", "gemini-2.5-flash:generateContent"]
+    assert result.model == "gemini-2.5-flash" and provider.model == "gemini-flash-latest"

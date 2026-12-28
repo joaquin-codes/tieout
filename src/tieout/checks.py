@@ -126,8 +126,8 @@ def _identity(
 
 
 _UNIT_PATTERNS = {
-    "thousands": re.compile(r"\bteur\b|\beur\s?k\b|€\s?k\b|\bthousand|\bin\s+teur|\bin\s+€?\s?000\b|\beur\s?'000", re.I),
-    "millions": re.compile(r"\beur\s?m\b|\beurm\b|€\s?m\b|\bmillion|\bmio\b|\bin\s+eur\s?mn\b", re.I),
+    "thousands": re.compile(r"\bteur\b|\beur\s?k\b|€\s?k\b|\bthousand|\beur\s?['’]000|\bin\s+€?\s?000\b", re.I),
+    "millions": re.compile(r"\beur\s?m\b|\beurm\b|\bmeur\b|€\s?m\b|\bmillion|\bmio\b|\beur\s?mn\b", re.I),
 }
 
 

@@ -1,0 +1,83 @@
+{
+ "slug": "lenzing-2025",
+ "company": "Lenzing AG",
+ "unit": "thousands",
+ "source": "Read off the primary consolidated statements; totals checked against the printed subtotals.",
+ "fields": {
+  "revenue": {
+   "current": 2602432,
+   "prior": 2663898,
+   "page": 199
+  },
+  "cost_of_sales": {
+   "current": -2264056,
+   "prior": -2155843,
+   "page": 199
+  },
+  "gross_profit": {
+   "current": 338377,
+   "prior": 508055,
+   "page": 199
+  },
+  "ebit": {
+   "current": 17600,
+   "prior": 88503,
+   "page": 199
+  },
+  "profit_before_tax": {
+   "current": -122485,
+   "prior": -42005,
+   "page": 199
+  },
+  "income_tax": {
+   "current": -12728,
+   "prior": -96273,
+   "page": 199
+  },
+  "net_profit": {
+   "current": -135212,
+   "prior": -138278,
+   "page": 199
+  },
+  "net_profit_parent": {
+   "current": -210306,
+   "prior": -156601,
+   "page": 199
+  },
+  "total_assets": {
+   "current": 4609409,
+   "prior": 4976782,
+   "page": 201
+  },
+  "total_equity": {
+   "current": 1305342,
+   "prior": 1652001,
+   "page": 201
+  },
+  "non_current_liabilities": {
+   "current": 2105417,
+   "prior": 2238983,
+   "page": 201
+  },
+  "current_liabilities": {
+   "current": 1198651,
+   "prior": 1085797,
+   "page": 201
+  },
+  "cash": {
+   "current": 675007,
+   "prior": 442297,
+   "page": 201
+  },
+  "operating_cash_flow": {
+   "current": 419745,
+   "prior": 395048,
+   "page": 203
+  },
+  "capex": {
+   "current": -141083,
+   "prior": -153761,
+   "page": 203
+  }
+ }
+}

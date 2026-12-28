@@ -13,6 +13,10 @@ import httpx
 class ProviderError(RuntimeError):
     """The model or the API did something we can't use."""
 
+    def __init__(self, message: str, status: int | None = None) -> None:
+        super().__init__(message)
+        self.status = status
+
 
 @dataclass
 class Usage:
@@ -102,4 +106,4 @@ def post_with_retries(
             break
         sleep(_retry_delay(response, attempt))
     assert last is not None
-    raise ProviderError(f"HTTP {last.status_code} from {url.split('?')[0]}: {last.text[:600]}")
+    raise ProviderError(f"HTTP {last.status_code} from {url.split('?')[0]}: {last.text[:600]}", last.status_code)

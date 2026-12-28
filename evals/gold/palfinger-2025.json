@@ -1,0 +1,83 @@
+{
+ "slug": "palfinger-2025",
+ "company": "PALFINGER AG",
+ "unit": "thousands",
+ "source": "Read off the primary consolidated statements; totals checked against the printed subtotals.",
+ "fields": {
+  "revenue": {
+   "current": 2339288,
+   "prior": 2359843,
+   "page": 183
+  },
+  "cost_of_sales": {
+   "current": -1725439,
+   "prior": -1759658,
+   "page": 183
+  },
+  "gross_profit": {
+   "current": 613849,
+   "prior": 600185,
+   "page": 183
+  },
+  "ebit": {
+   "current": 174328,
+   "prior": 185628,
+   "page": 183
+  },
+  "profit_before_tax": {
+   "current": 138358,
+   "prior": 141967,
+   "page": 183
+  },
+  "income_tax": {
+   "current": -32662,
+   "prior": -31217,
+   "page": 183
+  },
+  "net_profit": {
+   "current": 105696,
+   "prior": 110750,
+   "page": 183
+  },
+  "net_profit_parent": {
+   "current": 96683,
+   "prior": 100018,
+   "page": 183
+  },
+  "total_assets": {
+   "current": 2142636,
+   "prior": 2134525,
+   "page": 185
+  },
+  "total_equity": {
+   "current": 919178,
+   "prior": 753067,
+   "page": 185
+  },
+  "non_current_liabilities": {
+   "current": 573744,
+   "prior": 752948,
+   "page": 185
+  },
+  "current_liabilities": {
+   "current": 649714,
+   "prior": 628510,
+   "page": 185
+  },
+  "cash": {
+   "current": 157468,
+   "prior": 131803,
+   "page": 185
+  },
+  "operating_cash_flow": {
+   "current": 302317,
+   "prior": 306373,
+   "page": 188
+  },
+  "capex": {
+   "current": -107775,
+   "prior": -151784,
+   "page": 188
+  }
+ }
+}

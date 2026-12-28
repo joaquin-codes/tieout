@@ -1,0 +1,83 @@
+{
+ "slug": "andritz-2025",
+ "company": "ANDRITZ AG",
+ "unit": "millions",
+ "source": "Read off the primary consolidated statements; totals checked against the printed subtotals.",
+ "fields": {
+  "revenue": {
+   "current": 7883.1,
+   "prior": 8313.7,
+   "page": 44
+  },
+  "cost_of_sales": {
+   "current": null,
+   "prior": null,
+   "page": null
+  },
+  "gross_profit": {
+   "current": null,
+   "prior": null,
+   "page": null
+  },
+  "ebit": {
+   "current": 582.8,
+   "prior": 661.9,
+   "page": 44
+  },
+  "profit_before_tax": {
+   "current": 599.3,
+   "prior": 646.5,
+   "page": 44
+  },
+  "income_tax": {
+   "current": -142.2,
+   "prior": -150.0,
+   "page": 44
+  },
+  "net_profit": {
+   "current": 457.1,
+   "prior": 496.5,
+   "page": 44
+  },
+  "net_profit_parent": {
+   "current": 456.3,
+   "prior": 496.5,
+   "page": 44
+  },
+  "total_assets": {
+   "current": 8610.1,
+   "prior": 8163.0,
+   "page": 46
+  },
+  "total_equity": {
+   "current": 2455.8,
+   "prior": 2280.0,
+   "page": 46
+  },
+  "non_current_liabilities": {
+   "current": 1266.6,
+   "prior": 1188.5,
+   "page": 46
+  },
+  "current_liabilities": {
+   "current": 4887.7,
+   "prior": 4694.5,
+   "page": 46
+  },
+  "cash": {
+   "current": 911.6,
+   "prior": 1164.6,
+   "page": 46
+  },
+  "operating_cash_flow": {
+   "current": 652.7,
+   "prior": 636.5,
+   "page": 47
+  },
+  "capex": {
+   "current": -198.1,
+   "prior": -179.5,
+   "page": 47
+  }
+ }
+}

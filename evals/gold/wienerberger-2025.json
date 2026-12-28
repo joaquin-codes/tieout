@@ -1,0 +1,83 @@
+{
+ "slug": "wienerberger-2025",
+ "company": "Wienerberger AG",
+ "unit": "millions",
+ "source": "Read off the primary consolidated statements; totals checked against the printed subtotals.",
+ "fields": {
+  "revenue": {
+   "current": 4566,
+   "prior": 4513,
+   "page": 155
+  },
+  "cost_of_sales": {
+   "current": -2963,
+   "prior": -2902,
+   "page": 155
+  },
+  "gross_profit": {
+   "current": 1603,
+   "prior": 1610,
+   "page": 155
+  },
+  "ebit": {
+   "current": 332,
+   "prior": 294,
+   "page": 155
+  },
+  "profit_before_tax": {
+   "current": 233,
+   "prior": 151,
+   "page": 155
+  },
+  "income_tax": {
+   "current": -65,
+   "prior": -67,
+   "page": 155
+  },
+  "net_profit": {
+   "current": 168,
+   "prior": 84,
+   "page": 155
+  },
+  "net_profit_parent": {
+   "current": 166,
+   "prior": 80,
+   "page": 155
+  },
+  "total_assets": {
+   "current": 6142,
+   "prior": 6418,
+   "page": 157
+  },
+  "total_equity": {
+   "current": 2802,
+   "prior": 2883,
+   "page": 157
+  },
+  "non_current_liabilities": {
+   "current": 2013,
+   "prior": 1977,
+   "page": 157
+  },
+  "current_liabilities": {
+   "current": 1327,
+   "prior": 1559,
+   "page": 157
+  },
+  "cash": {
+   "current": 213,
+   "prior": 262,
+   "page": 157
+  },
+  "operating_cash_flow": {
+   "current": 630,
+   "prior": 606,
+   "page": 159
+  },
+  "capex": {
+   "current": -281,
+   "prior": -312,
+   "page": 159
+  }
+ }
+}

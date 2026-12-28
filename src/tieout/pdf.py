@@ -8,6 +8,26 @@ from collections.abc import Iterable
 from dataclasses import dataclass, field
 from pathlib import Path
 
+# Some reports are typeset with symbol-encoded fonts: their text layer puts every character in
+# the Unicode private use area (U+F020-U+F0FF), so "253,417" extracts as "\uf032\uf035\uf033,...".
+# Shifting those back by 0xF000 recovers the real characters. A few ligatures sit at the
+# Mac Roman positions (0xDE = fi, 0xDF = fl).
+_PUA_LIGATURES = {0xF0DE: "fi", 0xF0DF: "fl"}
+_TRANSLATE = {
+    **{cp: chr(cp - 0xF000) for cp in range(0xF020, 0xF07F)},
+    **{cp: text for cp, text in _PUA_LIGATURES.items()},
+    0xFB01: "fi",
+    0xFB02: "fl",
+    0x00AD: "",  # soft hyphen
+    0x00A0: " ",  # no-break space
+    0x202F: " ",  # narrow no-break space, used as a thousands separator
+}
+
+
+def clean_text(text: str) -> str:
+    """Undo PDF text-layer quirks that would hide figures from both the model and the checks."""
+    return text.replace("\r\n", "\n").replace("\r", "\n").translate(_TRANSLATE)
+
 
 @dataclass
 class Page:
@@ -57,7 +77,7 @@ def load_pdf(path: str | Path) -> Document:
             finally:
                 textpage.close()
                 page.close()
-            pages.append(Page(number=index + 1, text=text.replace("\r\n", "\n").replace("\r", "\n")))
+            pages.append(Page(number=index + 1, text=clean_text(text)))
     finally:
         pdf.close()
     return Document(name=path.name, sha256=sha256_file(path), total_pages=len(pages), pages=pages, path=str(path))

@@ -7,6 +7,7 @@ scaling and arithmetic happen in Python, where they can be tested and checked.
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from typing import Any, Literal
 
@@ -157,7 +158,12 @@ class Extraction(BaseModel):
     @field_validator("fiscal_year", "prior_year", mode="before")
     @classmethod
     def _year(cls, v: Any) -> Any:
-        return None if v is None else str(v).strip()
+        """'Jan-Dec 2025' -> '2025'; '20241' (2024 with a footnote mark) -> '2024'; '2025/26' kept."""
+        if v is None:
+            return None
+        text = str(v).strip()
+        match = re.search(r"(?<!\d)((?:19|20)\d\d(?:/\d\d)?)", text)
+        return match.group(1) if match else text
 
     @field_validator("unit", mode="before")
     @classmethod

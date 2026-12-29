@@ -2,12 +2,12 @@
 
 from __future__ import annotations
 
-import time
 from typing import Any
 
 import httpx
 
 from tieout.providers.base import ProviderError, ToolResult, ToolSpec, Usage, post_with_retries
+from tieout.providers.base import elapsed as _elapsed
 
 DEFAULT_MODEL = "claude-sonnet-5-5"
 BASE_URL = "https://api.anthropic.com/v1"
@@ -25,7 +25,7 @@ class AnthropicProvider:
         client: httpx.Client | None = None,
         base_url: str = BASE_URL,
         timeout: float = 240.0,
-        max_retries: int = 4,
+        max_retries: int = 6,
         max_tokens: int = 4096,
     ) -> None:
         if not api_key:
@@ -54,12 +54,11 @@ class AnthropicProvider:
             "anthropic-version": API_VERSION,
             "content-type": "application/json",
         }
-        started = time.perf_counter()
         response = post_with_retries(
             self.client, f"{self.base_url}/messages", json=self.build_request(system, user, tool),
             headers=headers, max_retries=self.max_retries,
         )
-        latency = time.perf_counter() - started
+        latency = _elapsed(response)
         return self.parse_response(response.json(), latency)
 
     def parse_response(self, data: dict[str, Any], latency: float = 0.0) -> ToolResult:

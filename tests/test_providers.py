@@ -140,3 +140,19 @@ def test_gemini_falls_back_when_the_latest_alias_is_missing():
     result = provider.call_tool(system="s", user="u", tool=TOOL)
     assert asked == ["gemini-flash-latest:generateContent", "gemini-2.5-flash:generateContent"]
     assert result.model == "gemini-2.5-flash" and provider.model == "gemini-flash-latest"
+
+
+def test_recording_reuses_existing_answers(tmp_path):
+    calls = []
+
+    class Live:
+        name, model = "gemini", "gemini-flash-latest"
+
+        def call_tool(self, **kw):
+            calls.append(kw["cache_key"])
+            return ToolResult(args={"n": len(calls)}, provider="gemini", model="m")
+
+    rec = RecordingProvider(Live(), tmp_path)
+    first = rec.call_tool(system="s", user="u", tool=TOOL, cache_key="doc|v1|attempt1")
+    again = rec.call_tool(system="s", user="u", tool=TOOL, cache_key="doc|v1|attempt1")
+    assert calls == ["doc|v1|attempt1"] and first.args == again.args == {"n": 1}

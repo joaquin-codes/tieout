@@ -102,8 +102,10 @@ def cmd_eval(args) -> int:
     env, _ = load_env(args.env)
     provider = _provider(args, env)
 
-    def report(entry, run, score):
-        if score:
+    def report(entry, run, score, error=None):
+        if error:
+            console.print(f"  {entry['company']:<28} [red]failed:[/] {error[:200]}")
+        elif score:
             colour = "green" if score.accuracy >= 0.95 else "yellow" if score.accuracy >= 0.8 else "red"
             console.print(f"  {entry['company']:<28} [{colour}]{score.correct}/{score.total} correct[/]  "
                           f"grounded {score.grounding_rate:.0%}  checks {score.checks_passed}/{score.checks_total}  "
@@ -121,7 +123,12 @@ def cmd_eval(args) -> int:
         console.print(f"\n[bold]{t['correct']}/{t['fields']} fields correct ({t['accuracy']:.1%})[/], "
                       f"{t['hallucinated']} hallucinated, grounding {t['grounding_rate']:.1%}, "
                       f"checks {t['checks_passed']}/{t['checks_total']}")
+    if summary.get("failures"):
+        console.print(f"[yellow]{len(summary['failures'])} report(s) failed. Run the same command again to retry "
+                      "only those (with --record, finished reports are reused).[/]")
     console.print(f"[dim]Results in {args.out}[/]")
+    if summary.get("failures"):
+        return 1
     if args.min_accuracy is not None and t["accuracy"] < args.min_accuracy:
         console.print(f"[red]Accuracy {t['accuracy']:.1%} is below the required {args.min_accuracy:.0%}.[/]")
         return 1

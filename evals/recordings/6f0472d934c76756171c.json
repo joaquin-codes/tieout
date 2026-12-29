@@ -1,0 +1,112 @@
+{
+ "key": "6f0472d934c76756171c",
+ "cache_key": "65f560698c6d40c92cf9316f1b5d80d70eb4fded74860c7692615e9fe635a6e0|v1|attempt1",
+ "recorded_at": "2026-12-28T00:36:12+00:00",
+ "args": {
+  "prior_year": "2024",
+  "currency": "EUR",
+  "unit": "millions",
+  "company": "Wienerberger AG",
+  "figures": {
+   "income_tax": {
+    "current": "–65",
+    "row_label": "Income taxes",
+    "prior": "–67",
+    "page": 155
+   },
+   "net_profit_parent": {
+    "page": 155,
+    "current": "166",
+    "prior": "80",
+    "row_label": "attributable to shareholders of Wienerberger AG"
+   },
+   "cash": {
+    "row_label": "Cash and cash equivalents",
+    "current": "213",
+    "prior": "262",
+    "page": 157
+   },
+   "total_assets": {
+    "current": "6,142",
+    "row_label": "Total assets",
+    "prior": "6,418",
+    "page": 157
+   },
+   "profit_before_tax": {
+    "current": "233",
+    "prior": "151",
+    "page": 155,
+    "row_label": "Profit before tax"
+   },
+   "current_liabilities": {
+    "current": "1,327",
+    "prior": "1,559",
+    "row_label": "Current liabilities",
+    "page": 157
+   },
+   "total_equity": {
+    "page": 157,
+    "current": "2,802",
+    "prior": "2,883",
+    "row_label": "Total equity"
+   },
+   "net_profit": {
+    "row_label": "Profit after tax",
+    "page": 155,
+    "current": "168",
+    "prior": "84"
+   },
+   "gross_profit": {
+    "current": "1,603",
+    "row_label": "Gross profit",
+    "prior": "1,610",
+    "page": 155
+   },
+   "cost_of_sales": {
+    "prior": "–2,902",
+    "current": "–2,963",
+    "row_label": "Cost of goods sold",
+    "page": 155
+   },
+   "non_current_liabilities": {
+    "page": 157,
+    "prior": "1,977",
+    "row_label": "Non-current liabilities",
+    "current": "2,013"
+   },
+   "capex": {
+    "row_label": "Payments made for property, plant and equipment and intangible assets",
+    "page": 159,
+    "prior": "–312",
+    "current": "–281"
+   },
+   "operating_cash_flow": {
+    "prior": "606",
+    "row_label": "Cash flows from operating activities",
+    "page": 159,
+    "current": "630"
+   },
+   "ebit": {
+    "current": "332",
+    "row_label": "Operating profit (EBIT)",
+    "prior": "294",
+    "page": 155
+   },
+   "revenue": {
+    "row_label": "Revenues",
+    "prior": "4,513",
+    "current": "4,566",
+    "page": 155
+   }
+  },
+  "fiscal_year": "2025",
+  "notes": "2024 comparative figures on the balance sheet and cash flow statement are labelled as adjusted."
+ },
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "usage": {
+  "input_tokens": 5331,
+  "output_tokens": 1946
+ },
+ "latency_s": 77.1503555001691
+}

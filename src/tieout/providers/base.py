@@ -67,6 +67,14 @@ class Provider(Protocol):
 RETRYABLE = {408, 429, 500, 502, 503, 504, 529}
 
 
+def elapsed(response: httpx.Response) -> float:
+    """Time the successful request took, excluding any earlier rate-limit waits."""
+    try:
+        return response.elapsed.total_seconds()
+    except RuntimeError:  # responses built in tests have no timing
+        return 0.0
+
+
 def _retry_delay(response: httpx.Response, attempt: int) -> float:
     header = response.headers.get("retry-after")
     if header:
@@ -86,7 +94,7 @@ def post_with_retries(
     *,
     json: dict[str, Any],
     headers: dict[str, str],
-    max_retries: int = 4,
+    max_retries: int = 6,
     sleep=time.sleep,
 ) -> httpx.Response:
     """POST with backoff on rate limits and transient server errors."""

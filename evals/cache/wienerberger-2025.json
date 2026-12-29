@@ -1,0 +1,99 @@
+{
+ "name": "wienerberger-2025.pdf",
+ "sha256": "65f560698c6d40c92cf9316f1b5d80d70eb4fded74860c7692615e9fe635a6e0",
+ "total_pages": 245,
+ "pages": [
+  {
+   "number": 155,
+   "text": "155\nCorporate Governance Report | Management Report | Consolidated Financial Statements\nConsolidated Income Statement \nin EURm Note 2025 2024\nRevenues 6 4,566 4,513\nCost of goods sold 7 –2,963 –2,902\nGross profit 1,603 1,610\nOther operating income 7 148 137\nSelling expenses 7 –910 –885\nAdministrative expenses 7 –364 –357\nImpairment of assets 7, 13 –13 –51\nOther operating expenses 7 –132 –160\nOperating profit (EBIT) 332 294\nShare of results from investments in associates and joint ventures 19 –1 –2\nInterest income 14 10 19\nInterest expenses 14 –108 –119\nOther financial result 14 – –41\nFinancial result –99 –143\nProfit before tax 233 151\nIncome taxes 15 –65 –67\nProfit after tax 168 84\nattributable to shareholders of Wienerberger AG 166 80\nattributable to non-controlling interests 2 5\nEarnings per share (in EUR) 16 1.52 0.72\nDiluted earnings per share (in EUR) 16 1.52 0.72"
+  },
+  {
+   "number": 157,
+   "text": "157\nCorporate Governance Report | Management Report | Consolidated Financial Statements\nConsolidated Balance Sheet\nin EURm Note 2025\n2024\nadjusted*\nAssets\nGoodwill 18 593 593\nOther intangible assets 18 465 479\nProperty, plant and equipment 18 2,902 2,923\nInvestment property 18 56 56\nInvestments in associates and joint ventures 19 14 16\nFinancial investments and other financial assets 20 45 36\nOther receivables 23 10 14\nDeferred tax assets 31 46 56\nNon-current assets 4,130 4,173\nInventories 21 1,329 1,341\nTrade receivables 22 248 345\nCurrent tax assets 25 53\nOther receivables 23 128 133\nSecurities and other financial assets 24, 33 69 112\nCash and cash equivalents 25 213 262\nCurrent assets 2,012 2,246\nTotal assets 6,142 6,418\nEquity and liabilities\nIssued capital 109 112\nShare premium 984 1,044\nRetained earnings 1,968 1,905\nOther reserves –256 –161\nTreasury shares –8 –42\nEquity attributable to shareholders of Wienerberger AG 2,797 2,857\nNon-controlling interests 5 26\nTotal equity 26 2,802 2,883\nFinancial liabilities 32, 33 1,582 1,522\nEmployee benefits 28 101 113\nOther provisions 29 109 116\nOther liabilities 30 42 26\nDeferred tax liabilities 31 178 200\nNon-current liabilities 2,013 1,977\nFinancial liabilities 32, 33 336 605\nTrade payables 454 418\nOther provisions 29 76 82\nOther liabilities 30 436 431\nCurrent tax liabilities 25 24\nCurrent liabilities 1,327 1,559\nTotal equity and liabilities 6,142 6,418\n* Comparative information was adjusted for a change in accounting policies (see note 2). "
+  },
+  {
+   "number": 159,
+   "text": "159\nCorporate Governance Report | Management Report | Consolidated Financial Statements\nConsolidated Statement of \nCash Flows\nin EURm Note 2025\n2024\nadjusted*\nProfit before tax 233 151\nAdjustments:\n Depreciation and amortization 10 377 362\n Impairment of assets 10 13 51\n Changes in non-current provisions 28, 29 –14 –32\n Results from investments in associates and joint ventures 19 1 2\n Gains and losses from disposal of assets –12 –27\n Interest result 14 98 100\n Other non-cash income and expenses –18 48\nInterest paid –110 –103\nInterest received 8 13\nIncome taxes paid –50 –98\nGross cash flow 526 467\nChanges in:\n Inventories –26 56\n Trade receivables 89 82\n Trade payables 40 16\n Other net-current assets 1 –14\nCash flows from operating activities 630 606\nProceeds from the sale of assets (including financial assets) 23 15\nPayments made for property, plant and equipment and intangible assets 18 –281 –312\nPayments made for investments in financial assets – –2\nDividend payments from associates and joint ventures 1 2\nChanges in securities and other financial assets 45 –10\nNet payments made for the acquisition of companies 3 –24 –634\nNet proceeds from the sale of companies – 12\nCash flows from investing activities –235 –930\nCash inflows from the increase in financial liabilities 27 254 1,117\nCash outflows from the repayment of financial liabilities 27 –456 –745\nCash outflows from the repayment of lease liabilities 27 –77 –72\nDividends paid to the shareholders of Wienerberger AG 26 –104 –100\nDividends paid to non-controlling interests 26 –3 –3\nPurchase of non-controlling interests 26 –24 –\nPurchase of treasury shares 26 –29 –34\nCash flows from financing activities –439 162\nChanges in cash and cash equivalents –45 –162\nEffect of movements in exchange rates on cash held –4 –\nCash and cash equivalents as of 1 January 262 423\nCash and cash equivalents as of 31 December 213 262\n* Comparative information was adjusted for a change in accounting policies (see note 2). "
+  }
+ ],
+ "locations": [
+  {
+   "statement": "income",
+   "pages": [
+    155
+   ],
+   "score": 9.8,
+   "reasons": [
+    "title \"consolidated income statement\" at top of page",
+    "9/10 typical line items",
+    "88% of lines are rows of figures"
+   ],
+   "runners_up": [
+    {
+     "page": 37,
+     "score": 5.683
+    },
+    {
+     "page": 169,
+     "score": 5.0
+    },
+    {
+     "page": 208,
+     "score": 4.962
+    }
+   ]
+  },
+  {
+   "statement": "balance",
+   "pages": [
+    157
+   ],
+   "score": 8.628,
+   "reasons": [
+    "title \"consolidated balance sheet\" at top of page",
+    "10/10 typical line items",
+    "85% of lines are rows of figures"
+   ],
+   "runners_up": [
+    {
+     "page": 39,
+     "score": 6.024
+    },
+    {
+     "page": 163,
+     "score": 5.15
+    },
+    {
+     "page": 210,
+     "score": 5.061
+    }
+   ]
+  },
+  {
+   "statement": "cashflow",
+   "pages": [
+    159
+   ],
+   "score": 8.015,
+   "reasons": [
+    "title \"consolidated statement of cash flows\" at top of page",
+    "9/10 typical line items",
+    "77% of lines are rows of figures"
+   ],
+   "runners_up": [
+    {
+     "page": 41,
+     "score": 4.559
+    },
+    {
+     "page": 163,
+     "score": 4.35
+    },
+    {
+     "page": 154,
+     "score": 3.335
+    }
+   ]
+  }
+ ]
+}

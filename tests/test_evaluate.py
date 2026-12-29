@@ -64,3 +64,29 @@ def test_eval_records_then_replays_offline(tmp_path, example_args):
     assert again["totals"] == {**summary["totals"], "latency_s": again["totals"]["latency_s"]}
     assert (tmp_path / "out2" / "summary.md").read_text().startswith("# Eval results")
     assert (tmp_path / "out2" / "peer-snapshot.xlsx").exists()
+
+
+def test_a_failing_report_does_not_stop_the_eval(tmp_path, example_args):
+    from tieout.providers import ProviderError
+
+    class Flaky(ScriptedProvider):
+        def call_tool(self, **kw):
+            if len(self.calls) == 0:
+                self.calls.append(kw)
+                raise ProviderError("HTTP 429: quota", 429)
+            return super().call_tool(**kw)
+
+    reports, gold_dir = tmp_path / "reports", tmp_path / "gold"
+    reports.mkdir()
+    gold_dir.mkdir()
+    entries = []
+    for slug in ("one", "two"):
+        (reports / f"{slug}.pdf").write_bytes(EXAMPLE_PDF.read_bytes())
+        (gold_dir / f"{slug}.json").write_text(json.dumps(gold_from(example_args)))
+        entries.append({"slug": slug, "company": slug, "file": f"{slug}.pdf"})
+    manifest = tmp_path / "reports.yaml"
+    manifest.write_text(yaml.safe_dump({"reports": entries}))
+    summary = run_eval(manifest, Flaky(example_args), reports_dir=reports, cache_dir=tmp_path / "c",
+                       gold_dir=gold_dir, out_dir=tmp_path / "out")
+    assert [f["slug"] for f in summary["failures"]] == ["one"]
+    assert summary["totals"]["reports"] == 1 and summary["totals"]["accuracy"] == 1.0

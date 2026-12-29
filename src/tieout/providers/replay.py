@@ -24,7 +24,10 @@ def recording_key(provider: str, model: str, cache_key: str) -> str:
 
 
 class RecordingProvider:
-    """Wraps a live provider and saves every response it returns."""
+    """Wraps a live provider: answers from existing recordings, calls the model only for what's missing.
+
+    That makes an interrupted eval resumable: run it again and it picks up where it stopped.
+    """
 
     def __init__(self, inner: Provider, directory: str | Path) -> None:
         self.inner = inner
@@ -33,6 +36,10 @@ class RecordingProvider:
         self.directory = Path(directory)
 
     def call_tool(self, *, system: str, user: str, tool: ToolSpec, cache_key: str | None = None) -> ToolResult:
+        if cache_key:
+            existing = self.directory / f"{recording_key(self.name, self.model, cache_key)}.json"
+            if existing.exists():
+                return ToolResult.from_dict(json.loads(existing.read_text("utf-8")))
         result = self.inner.call_tool(system=system, user=user, tool=tool, cache_key=cache_key)
         if cache_key:
             key = recording_key(self.name, self.model, cache_key)

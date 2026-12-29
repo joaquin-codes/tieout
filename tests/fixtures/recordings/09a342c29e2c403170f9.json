@@ -1,0 +1,112 @@
+{
+ "key": "09a342c29e2c403170f9",
+ "cache_key": "615e3a9e27d3a7fb6ed086aea70f9385e39b40ab6f21304b7ed7d0eb52b89462|v1|attempt1",
+ "recorded_at": "2026-12-28T00:54:51+00:00",
+ "args": {
+  "currency": "EUR",
+  "figures": {
+   "non_current_liabilities": {
+    "current": "563.2",
+    "prior": "571.9",
+    "row_label": "Non-current liabilities",
+    "page": 7
+   },
+   "revenue": {
+    "row_label": "Revenue",
+    "page": 5,
+    "current": "1,284.6",
+    "prior": "1,197.3"
+   },
+   "capex": {
+    "current": "(102.6)",
+    "row_label": "Payments for property, plant and equipment",
+    "prior": "(94.3)",
+    "page": 8
+   },
+   "cost_of_sales": {
+    "prior": "(801.9)",
+    "row_label": "Cost of sales",
+    "page": 5,
+    "current": "(842.1)"
+   },
+   "ebit": {
+    "page": 5,
+    "prior": "160.3",
+    "current": "195.4",
+    "row_label": "Operating result (EBIT)"
+   },
+   "net_profit_parent": {
+    "row_label": "thereof attributable to shareholders of the parent",
+    "current": "127.2",
+    "page": 5,
+    "prior": "104.1"
+   },
+   "net_profit": {
+    "prior": "107.6",
+    "page": 5,
+    "row_label": "Profit after tax",
+    "current": "131.9"
+   },
+   "total_assets": {
+    "row_label": "Total assets",
+    "prior": "1,642.1",
+    "page": 6,
+    "current": "1,753.5"
+   },
+   "operating_cash_flow": {
+    "page": 8,
+    "prior": "160.5",
+    "row_label": "Cash flow from operating activities",
+    "current": "178.8"
+   },
+   "profit_before_tax": {
+    "page": 5,
+    "prior": "140.7",
+    "current": "173.6",
+    "row_label": "Profit before tax"
+   },
+   "cash": {
+    "current": "164.9",
+    "page": 6,
+    "prior": "131.2",
+    "row_label": "Cash and cash equivalents"
+   },
+   "current_liabilities": {
+    "row_label": "Current liabilities",
+    "current": "377.7",
+    "page": 7,
+    "prior": "330.8"
+   },
+   "gross_profit": {
+    "row_label": "Gross profit",
+    "current": "442.5",
+    "page": 5,
+    "prior": "395.4"
+   },
+   "income_tax": {
+    "row_label": "Income taxes",
+    "prior": "(33.1)",
+    "page": 5,
+    "current": "(41.7)"
+   },
+   "total_equity": {
+    "row_label": "Total equity",
+    "current": "812.6",
+    "prior": "739.4",
+    "page": 7
+   }
+  },
+  "company": "example-annual-report",
+  "notes": null,
+  "fiscal_year": "2025",
+  "prior_year": "2024",
+  "unit": "millions"
+ },
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "usage": {
+  "input_tokens": 4666,
+  "output_tokens": 2735
+ },
+ "latency_s": 449.7322323997505
+}

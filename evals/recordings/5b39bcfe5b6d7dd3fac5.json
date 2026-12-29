@@ -1,0 +1,112 @@
+{
+ "key": "5b39bcfe5b6d7dd3fac5",
+ "cache_key": "a73cfd95bb07c03d2718561ab4bb78a5daa112bae6b344821825231101eb6066|v1|attempt1",
+ "recorded_at": "2026-12-28T00:37:14+00:00",
+ "args": {
+  "figures": {
+   "ebit": {
+    "row_label": "Earnings before interest and tax (EBIT)1",
+    "page": 199,
+    "current": "17,600",
+    "prior": "88,503"
+   },
+   "revenue": {
+    "current": "2,602,432",
+    "prior": "2,663,898",
+    "row_label": "Revenue",
+    "page": 199
+   },
+   "gross_profit": {
+    "row_label": "Gross profit",
+    "current": "338,377",
+    "page": 199,
+    "prior": "508,055"
+   },
+   "income_tax": {
+    "current": "(12,728)",
+    "prior": "(96,273)",
+    "page": 199,
+    "row_label": "Income tax expense"
+   },
+   "current_liabilities": {
+    "page": 201,
+    "prior": "1,085,797",
+    "current": "1,198,651",
+    "row_label": "Current liabilities"
+   },
+   "profit_before_tax": {
+    "current": "(122,485)",
+    "row_label": "Earnings before tax (EBT)",
+    "prior": "(42,005)",
+    "page": 199
+   },
+   "net_profit": {
+    "prior": "(138,278)",
+    "page": 199,
+    "current": "(135,212)",
+    "row_label": "Net profit/loss after tax"
+   },
+   "cost_of_sales": {
+    "row_label": "Cost of sales",
+    "current": "(2,264,056)",
+    "page": 199,
+    "prior": "(2,155,843)"
+   },
+   "operating_cash_flow": {
+    "row_label": "Cash flow from operating activities",
+    "page": 203,
+    "current": "419,745",
+    "prior": "395,048"
+   },
+   "non_current_liabilities": {
+    "current": "2,105,417",
+    "row_label": "Non-current liabilities",
+    "page": 201,
+    "prior": "2,238,983"
+   },
+   "cash": {
+    "prior": "442,297",
+    "row_label": "Cash and cash equivalents",
+    "page": 201,
+    "current": "675,007"
+   },
+   "total_equity": {
+    "page": 201,
+    "current": "1,305,342",
+    "prior": "1,652,001",
+    "row_label": "Equity"
+   },
+   "net_profit_parent": {
+    "prior": "(156,601)",
+    "page": 199,
+    "current": "(210,306)",
+    "row_label": "Shareholders of Lenzing AG"
+   },
+   "capex": {
+    "current": "(141,083)",
+    "row_label": "– Acquisition of intangible assets, property, plant and equipment, and biological assets",
+    "page": 203,
+    "prior": "(153,761)"
+   },
+   "total_assets": {
+    "page": 201,
+    "prior": "4,976,782",
+    "row_label": "Total assets",
+    "current": "4,609,409"
+   }
+  },
+  "currency": "EUR",
+  "unit": "thousands",
+  "company": "Lenzing Group",
+  "notes": null,
+  "prior_year": "2024",
+  "fiscal_year": "2025"
+ },
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "usage": {
+  "input_tokens": 6781,
+  "output_tokens": 2559
+ },
+ "latency_s": 36.202616000082344
+}

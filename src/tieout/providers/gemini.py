@@ -2,12 +2,12 @@
 
 from __future__ import annotations
 
-import time
 from typing import Any
 
 import httpx
 
 from tieout.providers.base import ProviderError, ToolResult, ToolSpec, Usage, post_with_retries
+from tieout.providers.base import elapsed as _elapsed
 
 DEFAULT_MODEL = "gemini-flash-latest"
 # Tried in order if the default alias isn't served to this key.
@@ -26,7 +26,7 @@ class GeminiProvider:
         client: httpx.Client | None = None,
         base_url: str = BASE_URL,
         timeout: float = 240.0,
-        max_retries: int = 4,
+        max_retries: int = 6,
     ) -> None:
         if not api_key:
             raise ProviderError("GEMINI_API_KEY is missing. Put it in your .env file.")
@@ -63,7 +63,6 @@ class GeminiProvider:
     def call_tool(self, *, system: str, user: str, tool: ToolSpec, cache_key: str | None = None) -> ToolResult:
         while True:
             url = f"{self.base_url}/models/{self._serving_model}:generateContent"
-            started = time.perf_counter()
             try:
                 response = post_with_retries(
                     self.client, url, json=self.build_request(system, user, tool), headers=self._headers,
@@ -75,7 +74,7 @@ class GeminiProvider:
                     self._serving_model = self._fallbacks.pop(0)
                     continue
                 raise
-            latency = time.perf_counter() - started
+            latency = _elapsed(response)
             return self.parse_response(response.json(), latency)
 
     def parse_response(self, data: dict[str, Any], latency: float = 0.0) -> ToolResult:

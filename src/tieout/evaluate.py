@@ -13,7 +13,7 @@ import yaml
 from tieout.extract import RunResult, run_pipeline
 from tieout.locate import Location, locate, selected_pages
 from tieout.pdf import Document, load_page_cache, load_pdf, save_page_cache
-from tieout.providers.base import Provider
+from tieout.providers.base import Provider, ProviderError
 from tieout.schema import FIELD_BY_KEY, FIELDS, PERIODS, UNIT_TO_MILLIONS
 
 
@@ -159,12 +159,19 @@ def run_eval(
     out_dir.mkdir(parents=True, exist_ok=True)
     scores: list[ReportScore] = []
     runs: list[RunResult] = []
+    failures: list[dict[str, Any]] = []
     for entry in load_manifest(manifest):
         if only and entry["slug"] not in only:
             continue
         doc: Document
         doc, locations = prepare_document(entry, reports_dir, cache_dir, offline)
-        run = run_pipeline(doc, provider, locations=locations)
+        try:
+            run = run_pipeline(doc, provider, locations=locations)
+        except ProviderError as exc:
+            failures.append({"slug": entry["slug"], "company": entry.get("company"), "error": str(exc)[:500]})
+            if on_report:
+                on_report(entry, None, None, error=str(exc))
+            continue
         runs.append(run)
         (out_dir / f"{entry['slug']}.json").write_text(json.dumps(run.to_dict(), indent=1, ensure_ascii=False), "utf-8")
         write_workbook(run, out_dir / f"{entry['slug']}.xlsx")
@@ -178,6 +185,7 @@ def run_eval(
             on_report(entry, run, None)
 
     summary = summarize(scores, provider)
+    summary["failures"] = failures
     (out_dir / "summary.json").write_text(json.dumps(summary, indent=1), "utf-8")
     (out_dir / "summary.md").write_text(summary_markdown(summary), "utf-8")
     if runs:

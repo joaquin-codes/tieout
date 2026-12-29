@@ -1,0 +1,112 @@
+{
+ "key": "6159d746b5481ec74d6e",
+ "cache_key": "3e924c6d1446267f256593fefa36a56c7006424a29763dcf688bd898be9c7e52|v1|attempt1",
+ "recorded_at": "2026-12-28T00:36:36+00:00",
+ "args": {
+  "figures": {
+   "non_current_liabilities": {
+    "row_label": "Non-current liabilities",
+    "prior": "1,188.5",
+    "current": "1,266.6",
+    "page": 46
+   },
+   "profit_before_tax": {
+    "page": 44,
+    "prior": "646.5",
+    "row_label": "Earnings Before Taxes (EBT)",
+    "current": "599.3"
+   },
+   "current_liabilities": {
+    "prior": "4,694.5",
+    "row_label": "Current liabilities",
+    "page": 46,
+    "current": "4,887.7"
+   },
+   "operating_cash_flow": {
+    "prior": "636.5",
+    "row_label": "CASH FLOW FROM OPERATING ACTIVITIES",
+    "current": "652.7",
+    "page": 47
+   },
+   "gross_profit": {
+    "current": null,
+    "prior": null,
+    "page": null,
+    "row_label": null
+   },
+   "ebit": {
+    "page": 44,
+    "row_label": "Earnings Before Interest and Taxes (EBIT)",
+    "current": "582.8",
+    "prior": "661.9"
+   },
+   "net_profit": {
+    "page": 44,
+    "row_label": "NET INCOME",
+    "current": "457.1",
+    "prior": "496.5"
+   },
+   "cost_of_sales": {
+    "row_label": null,
+    "current": null,
+    "page": null,
+    "prior": null
+   },
+   "capex": {
+    "row_label": "Payments made for property, plant, and equipment and intangible assets",
+    "current": "-198.1",
+    "page": 47,
+    "prior": "-179.5"
+   },
+   "cash": {
+    "current": "911.6",
+    "row_label": "Cash and cash equivalents",
+    "page": 46,
+    "prior": "1,164.6"
+   },
+   "income_tax": {
+    "prior": "-150.0",
+    "page": 44,
+    "row_label": "Income taxes",
+    "current": "-142.2"
+   },
+   "total_equity": {
+    "page": 46,
+    "current": "2,455.8",
+    "prior": "2,280.0",
+    "row_label": "Total equity"
+   },
+   "revenue": {
+    "current": "7,883.1",
+    "row_label": "Revenue",
+    "prior": "8,313.7",
+    "page": 44
+   },
+   "total_assets": {
+    "row_label": "TOTAL ASSETS",
+    "prior": "8,163.0",
+    "page": 46,
+    "current": "8,610.1"
+   },
+   "net_profit_parent": {
+    "row_label": "Net income attributable to owners of the parent",
+    "prior": "496.5",
+    "current": "456.3",
+    "page": 44
+   }
+  },
+  "unit": "millions",
+  "prior_year": "2024",
+  "notes": "The consolidated income statement uses the nature-of-expense method; cost of sales and gross profit are not presented.",
+  "currency": "EUR",
+  "company": "ANDRITZ",
+  "fiscal_year": "2025"
+ },
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "usage": {
+  "input_tokens": 6154,
+  "output_tokens": 2226
+ },
+ "latency_s": 23.336570899933577
+}

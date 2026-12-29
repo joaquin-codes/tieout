@@ -24,7 +24,17 @@ in your spreadsheet. Tieout makes every figure prove itself:
 ## Results
 
 <!-- results:start -->
-_Results appear here after the first eval run._
+**116 of 116 printed figures extracted exactly, 0 made up, 46 of 46 tie-out checks passed** on four real Austrian annual reports (gemini-3.8-flash, first attempt every time). The fields a report doesn't print (ANDRITZ has no cost of sales or gross profit line) were correctly left empty: 120 of 120 fields right in total.
+
+| Annual report 2025 | Pages | Figures exactly right | Found on cited page | Tie-out checks | Model calls | Model time |
+|---|---:|---:|---:|---:|---:|---:|
+| Wienerberger AG | 245 | 30 / 30 | 100% | 12 / 12 | 1 | 77 s |
+| ANDRITZ AG | 159 | 26 / 26 | 100% | 10 / 10 | 1 | 23 s |
+| Lenzing AG | 293 | 30 / 30 | 100% | 12 / 12 | 1 | 36 s |
+| PALFINGER AG | 286 | 30 / 30 | 100% | 12 / 12 | 1 | 96 s |
+| **Total** | **983** | **116 / 116** | **100%** | **46 / 46** | **4** | **233 s** |
+
+The set is built to be awkward: Wienerberger's 245-page report has condensed decoy statements earlier on, ANDRITZ uses the nature-of-expense format, Lenzing reports a loss in EUR thousand with parentheses, and PALFINGER prints the prior year first, leaves subtotals unlabelled and hides every digit in a symbol font (see `clean_text` in `pdf.py`).
 <!-- results:end -->
 
 Gold labels are hand-checked figures from the primary statements of each report. A figure counts

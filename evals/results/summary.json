@@ -1,0 +1,1265 @@
+{
+ "provider": "gemini",
+ "model": "gemini-flash-latest",
+ "reports": [
+  {
+   "slug": "wienerberger-2025",
+   "company": "Wienerberger AG",
+   "fields": [
+    {
+     "field": "revenue",
+     "period": "current",
+     "gold": 4566,
+     "predicted": 4566.0,
+     "outcome": "correct",
+     "printed": "4,566",
+     "page": 155
+    },
+    {
+     "field": "revenue",
+     "period": "prior",
+     "gold": 4513,
+     "predicted": 4513.0,
+     "outcome": "correct",
+     "printed": "4,513",
+     "page": 155
+    },
+    {
+     "field": "cost_of_sales",
+     "period": "current",
+     "gold": -2963,
+     "predicted": -2963.0,
+     "outcome": "correct",
+     "printed": "\u20132,963",
+     "page": 155
+    },
+    {
+     "field": "cost_of_sales",
+     "period": "prior",
+     "gold": -2902,
+     "predicted": -2902.0,
+     "outcome": "correct",
+     "printed": "\u20132,902",
+     "page": 155
+    },
+    {
+     "field": "gross_profit",
+     "period": "current",
+     "gold": 1603,
+     "predicted": 1603.0,
+     "outcome": "correct",
+     "printed": "1,603",
+     "page": 155
+    },
+    {
+     "field": "gross_profit",
+     "period": "prior",
+     "gold": 1610,
+     "predicted": 1610.0,
+     "outcome": "correct",
+     "printed": "1,610",
+     "page": 155
+    },
+    {
+     "field": "ebit",
+     "period": "current",
+     "gold": 332,
+     "predicted": 332.0,
+     "outcome": "correct",
+     "printed": "332",
+     "page": 155
+    },
+    {
+     "field": "ebit",
+     "period": "prior",
+     "gold": 294,
+     "predicted": 294.0,
+     "outcome": "correct",
+     "printed": "294",
+     "page": 155
+    },
+    {
+     "field": "profit_before_tax",
+     "period": "current",
+     "gold": 233,
+     "predicted": 233.0,
+     "outcome": "correct",
+     "printed": "233",
+     "page": 155
+    },
+    {
+     "field": "profit_before_tax",
+     "period": "prior",
+     "gold": 151,
+     "predicted": 151.0,
+     "outcome": "correct",
+     "printed": "151",
+     "page": 155
+    },
+    {
+     "field": "income_tax",
+     "period": "current",
+     "gold": -65,
+     "predicted": -65.0,
+     "outcome": "correct",
+     "printed": "\u201365",
+     "page": 155
+    },
+    {
+     "field": "income_tax",
+     "period": "prior",
+     "gold": -67,
+     "predicted": -67.0,
+     "outcome": "correct",
+     "printed": "\u201367",
+     "page": 155
+    },
+    {
+     "field": "net_profit",
+     "period": "current",
+     "gold": 168,
+     "predicted": 168.0,
+     "outcome": "correct",
+     "printed": "168",
+     "page": 155
+    },
+    {
+     "field": "net_profit",
+     "period": "prior",
+     "gold": 84,
+     "predicted": 84.0,
+     "outcome": "correct",
+     "printed": "84",
+     "page": 155
+    },
+    {
+     "field": "net_profit_parent",
+     "period": "current",
+     "gold": 166,
+     "predicted": 166.0,
+     "outcome": "correct",
+     "printed": "166",
+     "page": 155
+    },
+    {
+     "field": "net_profit_parent",
+     "period": "prior",
+     "gold": 80,
+     "predicted": 80.0,
+     "outcome": "correct",
+     "printed": "80",
+     "page": 155
+    },
+    {
+     "field": "total_assets",
+     "period": "current",
+     "gold": 6142,
+     "predicted": 6142.0,
+     "outcome": "correct",
+     "printed": "6,142",
+     "page": 157
+    },
+    {
+     "field": "total_assets",
+     "period": "prior",
+     "gold": 6418,
+     "predicted": 6418.0,
+     "outcome": "correct",
+     "printed": "6,418",
+     "page": 157
+    },
+    {
+     "field": "total_equity",
+     "period": "current",
+     "gold": 2802,
+     "predicted": 2802.0,
+     "outcome": "correct",
+     "printed": "2,802",
+     "page": 157
+    },
+    {
+     "field": "total_equity",
+     "period": "prior",
+     "gold": 2883,
+     "predicted": 2883.0,
+     "outcome": "correct",
+     "printed": "2,883",
+     "page": 157
+    },
+    {
+     "field": "non_current_liabilities",
+     "period": "current",
+     "gold": 2013,
+     "predicted": 2013.0,
+     "outcome": "correct",
+     "printed": "2,013",
+     "page": 157
+    },
+    {
+     "field": "non_current_liabilities",
+     "period": "prior",
+     "gold": 1977,
+     "predicted": 1977.0,
+     "outcome": "correct",
+     "printed": "1,977",
+     "page": 157
+    },
+    {
+     "field": "current_liabilities",
+     "period": "current",
+     "gold": 1327,
+     "predicted": 1327.0,
+     "outcome": "correct",
+     "printed": "1,327",
+     "page": 157
+    },
+    {
+     "field": "current_liabilities",
+     "period": "prior",
+     "gold": 1559,
+     "predicted": 1559.0,
+     "outcome": "correct",
+     "printed": "1,559",
+     "page": 157
+    },
+    {
+     "field": "cash",
+     "period": "current",
+     "gold": 213,
+     "predicted": 213.0,
+     "outcome": "correct",
+     "printed": "213",
+     "page": 157
+    },
+    {
+     "field": "cash",
+     "period": "prior",
+     "gold": 262,
+     "predicted": 262.0,
+     "outcome": "correct",
+     "printed": "262",
+     "page": 157
+    },
+    {
+     "field": "operating_cash_flow",
+     "period": "current",
+     "gold": 630,
+     "predicted": 630.0,
+     "outcome": "correct",
+     "printed": "630",
+     "page": 159
+    },
+    {
+     "field": "operating_cash_flow",
+     "period": "prior",
+     "gold": 606,
+     "predicted": 606.0,
+     "outcome": "correct",
+     "printed": "606",
+     "page": 159
+    },
+    {
+     "field": "capex",
+     "period": "current",
+     "gold": -281,
+     "predicted": -281.0,
+     "outcome": "correct",
+     "printed": "\u2013281",
+     "page": 159
+    },
+    {
+     "field": "capex",
+     "period": "prior",
+     "gold": -312,
+     "predicted": -312.0,
+     "outcome": "correct",
+     "printed": "\u2013312",
+     "page": 159
+    }
+   ],
+   "grounded": 30,
+   "predicted": 30,
+   "checks_passed": 12,
+   "checks_total": 12,
+   "input_tokens": 5331,
+   "output_tokens": 1946,
+   "latency_s": 77.1503555001691,
+   "attempts": 1,
+   "repaired": false,
+   "total": 30,
+   "correct": 30,
+   "accuracy": 1.0,
+   "value_accuracy": 1.0,
+   "hallucinated": 0,
+   "grounding_rate": 1.0
+  },
+  {
+   "slug": "andritz-2025",
+   "company": "ANDRITZ AG",
+   "fields": [
+    {
+     "field": "revenue",
+     "period": "current",
+     "gold": 7883.1,
+     "predicted": 7883.1,
+     "outcome": "correct",
+     "printed": "7,883.1",
+     "page": 44
+    },
+    {
+     "field": "revenue",
+     "period": "prior",
+     "gold": 8313.7,
+     "predicted": 8313.7,
+     "outcome": "correct",
+     "printed": "8,313.7",
+     "page": 44
+    },
+    {
+     "field": "cost_of_sales",
+     "period": "current",
+     "gold": null,
+     "predicted": null,
+     "outcome": "correct_null",
+     "printed": null,
+     "page": null
+    },
+    {
+     "field": "cost_of_sales",
+     "period": "prior",
+     "gold": null,
+     "predicted": null,
+     "outcome": "correct_null",
+     "printed": null,
+     "page": null
+    },
+    {
+     "field": "gross_profit",
+     "period": "current",
+     "gold": null,
+     "predicted": null,
+     "outcome": "correct_null",
+     "printed": null,
+     "page": null
+    },
+    {
+     "field": "gross_profit",
+     "period": "prior",
+     "gold": null,
+     "predicted": null,
+     "outcome": "correct_null",
+     "printed": null,
+     "page": null
+    },
+    {
+     "field": "ebit",
+     "period": "current",
+     "gold": 582.8,
+     "predicted": 582.8,
+     "outcome": "correct",
+     "printed": "582.8",
+     "page": 44
+    },
+    {
+     "field": "ebit",
+     "period": "prior",
+     "gold": 661.9,
+     "predicted": 661.9,
+     "outcome": "correct",
+     "printed": "661.9",
+     "page": 44
+    },
+    {
+     "field": "profit_before_tax",
+     "period": "current",
+     "gold": 599.3,
+     "predicted": 599.3,
+     "outcome": "correct",
+     "printed": "599.3",
+     "page": 44
+    },
+    {
+     "field": "profit_before_tax",
+     "period": "prior",
+     "gold": 646.5,
+     "predicted": 646.5,
+     "outcome": "correct",
+     "printed": "646.5",
+     "page": 44
+    },
+    {
+     "field": "income_tax",
+     "period": "current",
+     "gold": -142.2,
+     "predicted": -142.2,
+     "outcome": "correct",
+     "printed": "-142.2",
+     "page": 44
+    },
+    {
+     "field": "income_tax",
+     "period": "prior",
+     "gold": -150.0,
+     "predicted": -150.0,
+     "outcome": "correct",
+     "printed": "-150.0",
+     "page": 44
+    },
+    {
+     "field": "net_profit",
+     "period": "current",
+     "gold": 457.1,
+     "predicted": 457.1,
+     "outcome": "correct",
+     "printed": "457.1",
+     "page": 44
+    },
+    {
+     "field": "net_profit",
+     "period": "prior",
+     "gold": 496.5,
+     "predicted": 496.5,
+     "outcome": "correct",
+     "printed": "496.5",
+     "page": 44
+    },
+    {
+     "field": "net_profit_parent",
+     "period": "current",
+     "gold": 456.3,
+     "predicted": 456.3,
+     "outcome": "correct",
+     "printed": "456.3",
+     "page": 44
+    },
+    {
+     "field": "net_profit_parent",
+     "period": "prior",
+     "gold": 496.5,
+     "predicted": 496.5,
+     "outcome": "correct",
+     "printed": "496.5",
+     "page": 44
+    },
+    {
+     "field": "total_assets",
+     "period": "current",
+     "gold": 8610.1,
+     "predicted": 8610.1,
+     "outcome": "correct",
+     "printed": "8,610.1",
+     "page": 46
+    },
+    {
+     "field": "total_assets",
+     "period": "prior",
+     "gold": 8163.0,
+     "predicted": 8163.0,
+     "outcome": "correct",
+     "printed": "8,163.0",
+     "page": 46
+    },
+    {
+     "field": "total_equity",
+     "period": "current",
+     "gold": 2455.8,
+     "predicted": 2455.8,
+     "outcome": "correct",
+     "printed": "2,455.8",
+     "page": 46
+    },
+    {
+     "field": "total_equity",
+     "period": "prior",
+     "gold": 2280.0,
+     "predicted": 2280.0,
+     "outcome": "correct",
+     "printed": "2,280.0",
+     "page": 46
+    },
+    {
+     "field": "non_current_liabilities",
+     "period": "current",
+     "gold": 1266.6,
+     "predicted": 1266.6,
+     "outcome": "correct",
+     "printed": "1,266.6",
+     "page": 46
+    },
+    {
+     "field": "non_current_liabilities",
+     "period": "prior",
+     "gold": 1188.5,
+     "predicted": 1188.5,
+     "outcome": "correct",
+     "printed": "1,188.5",
+     "page": 46
+    },
+    {
+     "field": "current_liabilities",
+     "period": "current",
+     "gold": 4887.7,
+     "predicted": 4887.7,
+     "outcome": "correct",
+     "printed": "4,887.7",
+     "page": 46
+    },
+    {
+     "field": "current_liabilities",
+     "period": "prior",
+     "gold": 4694.5,
+     "predicted": 4694.5,
+     "outcome": "correct",
+     "printed": "4,694.5",
+     "page": 46
+    },
+    {
+     "field": "cash",
+     "period": "current",
+     "gold": 911.6,
+     "predicted": 911.6,
+     "outcome": "correct",
+     "printed": "911.6",
+     "page": 46
+    },
+    {
+     "field": "cash",
+     "period": "prior",
+     "gold": 1164.6,
+     "predicted": 1164.6,
+     "outcome": "correct",
+     "printed": "1,164.6",
+     "page": 46
+    },
+    {
+     "field": "operating_cash_flow",
+     "period": "current",
+     "gold": 652.7,
+     "predicted": 652.7,
+     "outcome": "correct",
+     "printed": "652.7",
+     "page": 47
+    },
+    {
+     "field": "operating_cash_flow",
+     "period": "prior",
+     "gold": 636.5,
+     "predicted": 636.5,
+     "outcome": "correct",
+     "printed": "636.5",
+     "page": 47
+    },
+    {
+     "field": "capex",
+     "period": "current",
+     "gold": -198.1,
+     "predicted": -198.1,
+     "outcome": "correct",
+     "printed": "-198.1",
+     "page": 47
+    },
+    {
+     "field": "capex",
+     "period": "prior",
+     "gold": -179.5,
+     "predicted": -179.5,
+     "outcome": "correct",
+     "printed": "-179.5",
+     "page": 47
+    }
+   ],
+   "grounded": 26,
+   "predicted": 26,
+   "checks_passed": 10,
+   "checks_total": 10,
+   "input_tokens": 6154,
+   "output_tokens": 2226,
+   "latency_s": 23.336570899933577,
+   "attempts": 1,
+   "repaired": false,
+   "total": 30,
+   "correct": 30,
+   "accuracy": 1.0,
+   "value_accuracy": 1.0,
+   "hallucinated": 0,
+   "grounding_rate": 1.0
+  },
+  {
+   "slug": "lenzing-2025",
+   "company": "Lenzing AG",
+   "fields": [
+    {
+     "field": "revenue",
+     "period": "current",
+     "gold": 2602432,
+     "predicted": 2602432.0,
+     "outcome": "correct",
+     "printed": "2,602,432",
+     "page": 199
+    },
+    {
+     "field": "revenue",
+     "period": "prior",
+     "gold": 2663898,
+     "predicted": 2663898.0,
+     "outcome": "correct",
+     "printed": "2,663,898",
+     "page": 199
+    },
+    {
+     "field": "cost_of_sales",
+     "period": "current",
+     "gold": -2264056,
+     "predicted": -2264056.0,
+     "outcome": "correct",
+     "printed": "(2,264,056)",
+     "page": 199
+    },
+    {
+     "field": "cost_of_sales",
+     "period": "prior",
+     "gold": -2155843,
+     "predicted": -2155843.0,
+     "outcome": "correct",
+     "printed": "(2,155,843)",
+     "page": 199
+    },
+    {
+     "field": "gross_profit",
+     "period": "current",
+     "gold": 338377,
+     "predicted": 338377.0,
+     "outcome": "correct",
+     "printed": "338,377",
+     "page": 199
+    },
+    {
+     "field": "gross_profit",
+     "period": "prior",
+     "gold": 508055,
+     "predicted": 508055.0,
+     "outcome": "correct",
+     "printed": "508,055",
+     "page": 199
+    },
+    {
+     "field": "ebit",
+     "period": "current",
+     "gold": 17600,
+     "predicted": 17600.0,
+     "outcome": "correct",
+     "printed": "17,600",
+     "page": 199
+    },
+    {
+     "field": "ebit",
+     "period": "prior",
+     "gold": 88503,
+     "predicted": 88503.0,
+     "outcome": "correct",
+     "printed": "88,503",
+     "page": 199
+    },
+    {
+     "field": "profit_before_tax",
+     "period": "current",
+     "gold": -122485,
+     "predicted": -122485.0,
+     "outcome": "correct",
+     "printed": "(122,485)",
+     "page": 199
+    },
+    {
+     "field": "profit_before_tax",
+     "period": "prior",
+     "gold": -42005,
+     "predicted": -42005.0,
+     "outcome": "correct",
+     "printed": "(42,005)",
+     "page": 199
+    },
+    {
+     "field": "income_tax",
+     "period": "current",
+     "gold": -12728,
+     "predicted": -12728.0,
+     "outcome": "correct",
+     "printed": "(12,728)",
+     "page": 199
+    },
+    {
+     "field": "income_tax",
+     "period": "prior",
+     "gold": -96273,
+     "predicted": -96273.0,
+     "outcome": "correct",
+     "printed": "(96,273)",
+     "page": 199
+    },
+    {
+     "field": "net_profit",
+     "period": "current",
+     "gold": -135212,
+     "predicted": -135212.0,
+     "outcome": "correct",
+     "printed": "(135,212)",
+     "page": 199
+    },
+    {
+     "field": "net_profit",
+     "period": "prior",
+     "gold": -138278,
+     "predicted": -138278.0,
+     "outcome": "correct",
+     "printed": "(138,278)",
+     "page": 199
+    },
+    {
+     "field": "net_profit_parent",
+     "period": "current",
+     "gold": -210306,
+     "predicted": -210306.0,
+     "outcome": "correct",
+     "printed": "(210,306)",
+     "page": 199
+    },
+    {
+     "field": "net_profit_parent",
+     "period": "prior",
+     "gold": -156601,
+     "predicted": -156601.0,
+     "outcome": "correct",
+     "printed": "(156,601)",
+     "page": 199
+    },
+    {
+     "field": "total_assets",
+     "period": "current",
+     "gold": 4609409,
+     "predicted": 4609409.0,
+     "outcome": "correct",
+     "printed": "4,609,409",
+     "page": 201
+    },
+    {
+     "field": "total_assets",
+     "period": "prior",
+     "gold": 4976782,
+     "predicted": 4976782.0,
+     "outcome": "correct",
+     "printed": "4,976,782",
+     "page": 201
+    },
+    {
+     "field": "total_equity",
+     "period": "current",
+     "gold": 1305342,
+     "predicted": 1305342.0,
+     "outcome": "correct",
+     "printed": "1,305,342",
+     "page": 201
+    },
+    {
+     "field": "total_equity",
+     "period": "prior",
+     "gold": 1652001,
+     "predicted": 1652001.0,
+     "outcome": "correct",
+     "printed": "1,652,001",
+     "page": 201
+    },
+    {
+     "field": "non_current_liabilities",
+     "period": "current",
+     "gold": 2105417,
+     "predicted": 2105417.0,
+     "outcome": "correct",
+     "printed": "2,105,417",
+     "page": 201
+    },
+    {
+     "field": "non_current_liabilities",
+     "period": "prior",
+     "gold": 2238983,
+     "predicted": 2238983.0,
+     "outcome": "correct",
+     "printed": "2,238,983",
+     "page": 201
+    },
+    {
+     "field": "current_liabilities",
+     "period": "current",
+     "gold": 1198651,
+     "predicted": 1198651.0,
+     "outcome": "correct",
+     "printed": "1,198,651",
+     "page": 201
+    },
+    {
+     "field": "current_liabilities",
+     "period": "prior",
+     "gold": 1085797,
+     "predicted": 1085797.0,
+     "outcome": "correct",
+     "printed": "1,085,797",
+     "page": 201
+    },
+    {
+     "field": "cash",
+     "period": "current",
+     "gold": 675007,
+     "predicted": 675007.0,
+     "outcome": "correct",
+     "printed": "675,007",
+     "page": 201
+    },
+    {
+     "field": "cash",
+     "period": "prior",
+     "gold": 442297,
+     "predicted": 442297.0,
+     "outcome": "correct",
+     "printed": "442,297",
+     "page": 201
+    },
+    {
+     "field": "operating_cash_flow",
+     "period": "current",
+     "gold": 419745,
+     "predicted": 419745.0,
+     "outcome": "correct",
+     "printed": "419,745",
+     "page": 203
+    },
+    {
+     "field": "operating_cash_flow",
+     "period": "prior",
+     "gold": 395048,
+     "predicted": 395048.0,
+     "outcome": "correct",
+     "printed": "395,048",
+     "page": 203
+    },
+    {
+     "field": "capex",
+     "period": "current",
+     "gold": -141083,
+     "predicted": -141083.0,
+     "outcome": "correct",
+     "printed": "(141,083)",
+     "page": 203
+    },
+    {
+     "field": "capex",
+     "period": "prior",
+     "gold": -153761,
+     "predicted": -153761.0,
+     "outcome": "correct",
+     "printed": "(153,761)",
+     "page": 203
+    }
+   ],
+   "grounded": 30,
+   "predicted": 30,
+   "checks_passed": 12,
+   "checks_total": 12,
+   "input_tokens": 6781,
+   "output_tokens": 2559,
+   "latency_s": 36.202616000082344,
+   "attempts": 1,
+   "repaired": false,
+   "total": 30,
+   "correct": 30,
+   "accuracy": 1.0,
+   "value_accuracy": 1.0,
+   "hallucinated": 0,
+   "grounding_rate": 1.0
+  },
+  {
+   "slug": "palfinger-2025",
+   "company": "PALFINGER AG",
+   "fields": [
+    {
+     "field": "revenue",
+     "period": "current",
+     "gold": 2339288,
+     "predicted": 2339288.0,
+     "outcome": "correct",
+     "printed": "2,339,288",
+     "page": 183
+    },
+    {
+     "field": "revenue",
+     "period": "prior",
+     "gold": 2359843,
+     "predicted": 2359843.0,
+     "outcome": "correct",
+     "printed": "2,359,843",
+     "page": 183
+    },
+    {
+     "field": "cost_of_sales",
+     "period": "current",
+     "gold": -1725439,
+     "predicted": -1725439.0,
+     "outcome": "correct",
+     "printed": "(1,725,439)",
+     "page": 183
+    },
+    {
+     "field": "cost_of_sales",
+     "period": "prior",
+     "gold": -1759658,
+     "predicted": -1759658.0,
+     "outcome": "correct",
+     "printed": "(1,759,658)",
+     "page": 183
+    },
+    {
+     "field": "gross_profit",
+     "period": "current",
+     "gold": 613849,
+     "predicted": 613849.0,
+     "outcome": "correct",
+     "printed": "613,849",
+     "page": 183
+    },
+    {
+     "field": "gross_profit",
+     "period": "prior",
+     "gold": 600185,
+     "predicted": 600185.0,
+     "outcome": "correct",
+     "printed": "600,185",
+     "page": 183
+    },
+    {
+     "field": "ebit",
+     "period": "current",
+     "gold": 174328,
+     "predicted": 174328.0,
+     "outcome": "correct",
+     "printed": "174,328",
+     "page": 183
+    },
+    {
+     "field": "ebit",
+     "period": "prior",
+     "gold": 185628,
+     "predicted": 185628.0,
+     "outcome": "correct",
+     "printed": "185,628",
+     "page": 183
+    },
+    {
+     "field": "profit_before_tax",
+     "period": "current",
+     "gold": 138358,
+     "predicted": 138358.0,
+     "outcome": "correct",
+     "printed": "138,358",
+     "page": 183
+    },
+    {
+     "field": "profit_before_tax",
+     "period": "prior",
+     "gold": 141967,
+     "predicted": 141967.0,
+     "outcome": "correct",
+     "printed": "141,967",
+     "page": 183
+    },
+    {
+     "field": "income_tax",
+     "period": "current",
+     "gold": -32662,
+     "predicted": -32662.0,
+     "outcome": "correct",
+     "printed": "(32,662)",
+     "page": 183
+    },
+    {
+     "field": "income_tax",
+     "period": "prior",
+     "gold": -31217,
+     "predicted": -31217.0,
+     "outcome": "correct",
+     "printed": "(31,217)",
+     "page": 183
+    },
+    {
+     "field": "net_profit",
+     "period": "current",
+     "gold": 105696,
+     "predicted": 105696.0,
+     "outcome": "correct",
+     "printed": "105,696",
+     "page": 183
+    },
+    {
+     "field": "net_profit",
+     "period": "prior",
+     "gold": 110750,
+     "predicted": 110750.0,
+     "outcome": "correct",
+     "printed": "110,750",
+     "page": 183
+    },
+    {
+     "field": "net_profit_parent",
+     "period": "current",
+     "gold": 96683,
+     "predicted": 96683.0,
+     "outcome": "correct",
+     "printed": "96,683",
+     "page": 183
+    },
+    {
+     "field": "net_profit_parent",
+     "period": "prior",
+     "gold": 100018,
+     "predicted": 100018.0,
+     "outcome": "correct",
+     "printed": "100,018",
+     "page": 183
+    },
+    {
+     "field": "total_assets",
+     "period": "current",
+     "gold": 2142636,
+     "predicted": 2142636.0,
+     "outcome": "correct",
+     "printed": "2,142,636",
+     "page": 185
+    },
+    {
+     "field": "total_assets",
+     "period": "prior",
+     "gold": 2134525,
+     "predicted": 2134525.0,
+     "outcome": "correct",
+     "printed": "2,134,525",
+     "page": 185
+    },
+    {
+     "field": "total_equity",
+     "period": "current",
+     "gold": 919178,
+     "predicted": 919178.0,
+     "outcome": "correct",
+     "printed": "919,178",
+     "page": 185
+    },
+    {
+     "field": "total_equity",
+     "period": "prior",
+     "gold": 753067,
+     "predicted": 753067.0,
+     "outcome": "correct",
+     "printed": "753,067",
+     "page": 185
+    },
+    {
+     "field": "non_current_liabilities",
+     "period": "current",
+     "gold": 573744,
+     "predicted": 573744.0,
+     "outcome": "correct",
+     "printed": "573,744",
+     "page": 185
+    },
+    {
+     "field": "non_current_liabilities",
+     "period": "prior",
+     "gold": 752948,
+     "predicted": 752948.0,
+     "outcome": "correct",
+     "printed": "752,948",
+     "page": 185
+    },
+    {
+     "field": "current_liabilities",
+     "period": "current",
+     "gold": 649714,
+     "predicted": 649714.0,
+     "outcome": "correct",
+     "printed": "649,714",
+     "page": 185
+    },
+    {
+     "field": "current_liabilities",
+     "period": "prior",
+     "gold": 628510,
+     "predicted": 628510.0,
+     "outcome": "correct",
+     "printed": "628,510",
+     "page": 185
+    },
+    {
+     "field": "cash",
+     "period": "current",
+     "gold": 157468,
+     "predicted": 157468.0,
+     "outcome": "correct",
+     "printed": "157,468",
+     "page": 185
+    },
+    {
+     "field": "cash",
+     "period": "prior",
+     "gold": 131803,
+     "predicted": 131803.0,
+     "outcome": "correct",
+     "printed": "131,803",
+     "page": 185
+    },
+    {
+     "field": "operating_cash_flow",
+     "period": "current",
+     "gold": 302317,
+     "predicted": 302317.0,
+     "outcome": "correct",
+     "printed": "302,317",
+     "page": 188
+    },
+    {
+     "field": "operating_cash_flow",
+     "period": "prior",
+     "gold": 306373,
+     "predicted": 306373.0,
+     "outcome": "correct",
+     "printed": "306,373",
+     "page": 188
+    },
+    {
+     "field": "capex",
+     "period": "current",
+     "gold": -107775,
+     "predicted": -107775.0,
+     "outcome": "correct",
+     "printed": "(107,775)",
+     "page": 188
+    },
+    {
+     "field": "capex",
+     "period": "prior",
+     "gold": -151784,
+     "predicted": -151784.0,
+     "outcome": "correct",
+     "printed": "(151,784)",
+     "page": 188
+    }
+   ],
+   "grounded": 30,
+   "predicted": 30,
+   "checks_passed": 12,
+   "checks_total": 12,
+   "input_tokens": 6879,
+   "output_tokens": 13731,
+   "latency_s": 96.183956,
+   "attempts": 1,
+   "repaired": false,
+   "total": 30,
+   "correct": 30,
+   "accuracy": 1.0,
+   "value_accuracy": 1.0,
+   "hallucinated": 0,
+   "grounding_rate": 1.0
+  }
+ ],
+ "totals": {
+  "reports": 4,
+  "fields": 120,
+  "correct": 120,
+  "accuracy": 1.0,
+  "gold_values": 116,
+  "correct_values": 116,
+  "value_accuracy": 1.0,
+  "hallucinated": 0,
+  "grounding_rate": 1.0,
+  "checks_passed": 46,
+  "checks_total": 46,
+  "input_tokens": 25145,
+  "output_tokens": 20462,
+  "latency_s": 232.873498400185,
+  "repaired": 0
+ },
+ "per_field": {
+  "revenue": {
+   "correct": 8,
+   "total": 8,
+   "label": "Revenue"
+  },
+  "cost_of_sales": {
+   "correct": 8,
+   "total": 8,
+   "label": "Cost of sales"
+  },
+  "gross_profit": {
+   "correct": 8,
+   "total": 8,
+   "label": "Gross profit"
+  },
+  "ebit": {
+   "correct": 8,
+   "total": 8,
+   "label": "Operating profit (EBIT)"
+  },
+  "profit_before_tax": {
+   "correct": 8,
+   "total": 8,
+   "label": "Profit before tax"
+  },
+  "income_tax": {
+   "correct": 8,
+   "total": 8,
+   "label": "Income tax"
+  },
+  "net_profit": {
+   "correct": 8,
+   "total": 8,
+   "label": "Profit after tax"
+  },
+  "net_profit_parent": {
+   "correct": 8,
+   "total": 8,
+   "label": "Profit attributable to shareholders"
+  },
+  "total_assets": {
+   "correct": 8,
+   "total": 8,
+   "label": "Total assets"
+  },
+  "total_equity": {
+   "correct": 8,
+   "total": 8,
+   "label": "Total equity"
+  },
+  "non_current_liabilities": {
+   "correct": 8,
+   "total": 8,
+   "label": "Non-current liabilities"
+  },
+  "current_liabilities": {
+   "correct": 8,
+   "total": 8,
+   "label": "Current liabilities"
+  },
+  "cash": {
+   "correct": 8,
+   "total": 8,
+   "label": "Cash and cash equivalents"
+  },
+  "operating_cash_flow": {
+   "correct": 8,
+   "total": 8,
+   "label": "Cash flow from operating activities"
+  },
+  "capex": {
+   "correct": 8,
+   "total": 8,
+   "label": "Capital expenditure"
+  }
+ },
+ "failures": []
+}

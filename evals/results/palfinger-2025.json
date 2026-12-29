@@ -1,0 +1,604 @@
+{
+ "source": {
+  "name": "palfinger-2025.pdf",
+  "sha256": "78fe7adf1e92a64cf0b5d5bf9a65a0d85a4ecdbb62c72a7412a2529ae78b5db6",
+  "total_pages": 286
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-latest",
+ "model_version": "gemini-3.8-flash",
+ "locations": [
+  {
+   "statement": "income",
+   "pages": [
+    183
+   ],
+   "score": 8.95,
+   "reasons": [
+    "title \"consolidated income statement\" at top of page",
+    "8/10 typical line items",
+    "70% of lines are rows of figures"
+   ],
+   "runners_up": []
+  },
+  {
+   "statement": "balance",
+   "pages": [
+    185
+   ],
+   "score": 9.705,
+   "reasons": [
+    "title \"consolidated balance sheet\" at top of page",
+    "9/10 typical line items",
+    "84% of lines are rows of figures"
+   ],
+   "runners_up": []
+  },
+  {
+   "statement": "cashflow",
+   "pages": [
+    188
+   ],
+   "score": 9.158,
+   "reasons": [
+    "title \"consolidated statement of cash flows\" at top of page",
+    "8/10 typical line items",
+    "78% of lines are rows of figures"
+   ],
+   "runners_up": []
+  }
+ ],
+ "pages_sent": [
+  183,
+  185,
+  188
+ ],
+ "decimal": ".",
+ "extraction": {
+  "company": "PALFINGER AG",
+  "fiscal_year": "2025",
+  "prior_year": "2024",
+  "currency": "EUR",
+  "unit": "thousands",
+  "figures": {
+   "revenue": {
+    "row_label": "Revenue",
+    "page": 183,
+    "current": "2,339,288",
+    "prior": "2,359,843"
+   },
+   "cost_of_sales": {
+    "row_label": "Cost of sales",
+    "page": 183,
+    "current": "(1,725,439)",
+    "prior": "(1,759,658)"
+   },
+   "gross_profit": {
+    "row_label": "Gross profit",
+    "page": 183,
+    "current": "613,849",
+    "prior": "600,185"
+   },
+   "ebit": {
+    "row_label": "Earnings before interest and taxes - EBIT",
+    "page": 183,
+    "current": "174,328",
+    "prior": "185,628"
+   },
+   "profit_before_tax": {
+    "row_label": "Earnings before income tax",
+    "page": 183,
+    "current": "138,358",
+    "prior": "141,967"
+   },
+   "income_tax": {
+    "row_label": "Income tax",
+    "page": 183,
+    "current": "(32,662)",
+    "prior": "(31,217)"
+   },
+   "net_profit": {
+    "row_label": "Result after income tax",
+    "page": 183,
+    "current": "105,696",
+    "prior": "110,750"
+   },
+   "net_profit_parent": {
+    "row_label": "attributable to shareholders of PALFINGER AG (consolidated net profit or loss for the period)",
+    "page": 183,
+    "current": "96,683",
+    "prior": "100,018"
+   },
+   "total_assets": {
+    "row_label": "Assets",
+    "page": 185,
+    "current": "2,142,636",
+    "prior": "2,134,525"
+   },
+   "total_equity": {
+    "row_label": null,
+    "page": 185,
+    "current": "919,178",
+    "prior": "753,067"
+   },
+   "non_current_liabilities": {
+    "row_label": null,
+    "page": 185,
+    "current": "573,744",
+    "prior": "752,948"
+   },
+   "current_liabilities": {
+    "row_label": null,
+    "page": 185,
+    "current": "649,714",
+    "prior": "628,510"
+   },
+   "cash": {
+    "row_label": "Cash and cash equivalents",
+    "page": 185,
+    "current": "157,468",
+    "prior": "131,803"
+   },
+   "operating_cash_flow": {
+    "row_label": "Net cash flow from operating activities",
+    "page": 188,
+    "current": "302,317",
+    "prior": "306,373"
+   },
+   "capex": {
+    "row_label": "Purchase for the acquisition of intangible assets and property, plant and equipment",
+    "page": 188,
+    "current": "(107,775)",
+    "prior": "(151,784)"
+   }
+  },
+  "notes": "On the balance sheet (page 185), total equity, total non-current liabilities, and total current liabilities are printed as subtotal rows without text labels. On the cash flow statement (page 188), the line explicitly labelled 'Net cash flow from operating activities' is before interest and tax payments; the unlabelled subtotal after interest and taxes is 255,526 (2024: 228,003)."
+ },
+ "figures": [
+  {
+   "field": "revenue",
+   "period": "current",
+   "printed": "2,339,288",
+   "value": 2339288.0,
+   "page": 183,
+   "row_label": "Revenue",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "revenue",
+   "period": "prior",
+   "printed": "2,359,843",
+   "value": 2359843.0,
+   "page": 183,
+   "row_label": "Revenue",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "cost_of_sales",
+   "period": "current",
+   "printed": "(1,725,439)",
+   "value": -1725439.0,
+   "page": 183,
+   "row_label": "Cost of sales",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "cost_of_sales",
+   "period": "prior",
+   "printed": "(1,759,658)",
+   "value": -1759658.0,
+   "page": 183,
+   "row_label": "Cost of sales",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "gross_profit",
+   "period": "current",
+   "printed": "613,849",
+   "value": 613849.0,
+   "page": 183,
+   "row_label": "Gross profit",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "gross_profit",
+   "period": "prior",
+   "printed": "600,185",
+   "value": 600185.0,
+   "page": 183,
+   "row_label": "Gross profit",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "ebit",
+   "period": "current",
+   "printed": "174,328",
+   "value": 174328.0,
+   "page": 183,
+   "row_label": "Earnings before interest and taxes - EBIT",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "ebit",
+   "period": "prior",
+   "printed": "185,628",
+   "value": 185628.0,
+   "page": 183,
+   "row_label": "Earnings before interest and taxes - EBIT",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "profit_before_tax",
+   "period": "current",
+   "printed": "138,358",
+   "value": 138358.0,
+   "page": 183,
+   "row_label": "Earnings before income tax",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "profit_before_tax",
+   "period": "prior",
+   "printed": "141,967",
+   "value": 141967.0,
+   "page": 183,
+   "row_label": "Earnings before income tax",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "income_tax",
+   "period": "current",
+   "printed": "(32,662)",
+   "value": -32662.0,
+   "page": 183,
+   "row_label": "Income tax",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "income_tax",
+   "period": "prior",
+   "printed": "(31,217)",
+   "value": -31217.0,
+   "page": 183,
+   "row_label": "Income tax",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "net_profit",
+   "period": "current",
+   "printed": "105,696",
+   "value": 105696.0,
+   "page": 183,
+   "row_label": "Result after income tax",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "net_profit",
+   "period": "prior",
+   "printed": "110,750",
+   "value": 110750.0,
+   "page": 183,
+   "row_label": "Result after income tax",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "net_profit_parent",
+   "period": "current",
+   "printed": "96,683",
+   "value": 96683.0,
+   "page": 183,
+   "row_label": "attributable to shareholders of PALFINGER AG (consolidated net profit or loss for the period)",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "net_profit_parent",
+   "period": "prior",
+   "printed": "100,018",
+   "value": 100018.0,
+   "page": 183,
+   "row_label": "attributable to shareholders of PALFINGER AG (consolidated net profit or loss for the period)",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "total_assets",
+   "period": "current",
+   "printed": "2,142,636",
+   "value": 2142636.0,
+   "page": 185,
+   "row_label": "Assets",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "total_assets",
+   "period": "prior",
+   "printed": "2,134,525",
+   "value": 2134525.0,
+   "page": 185,
+   "row_label": "Assets",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "total_equity",
+   "period": "current",
+   "printed": "919,178",
+   "value": 919178.0,
+   "page": 185,
+   "row_label": null,
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "total_equity",
+   "period": "prior",
+   "printed": "753,067",
+   "value": 753067.0,
+   "page": 185,
+   "row_label": null,
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "non_current_liabilities",
+   "period": "current",
+   "printed": "573,744",
+   "value": 573744.0,
+   "page": 185,
+   "row_label": null,
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "non_current_liabilities",
+   "period": "prior",
+   "printed": "752,948",
+   "value": 752948.0,
+   "page": 185,
+   "row_label": null,
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "current_liabilities",
+   "period": "current",
+   "printed": "649,714",
+   "value": 649714.0,
+   "page": 185,
+   "row_label": null,
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "current_liabilities",
+   "period": "prior",
+   "printed": "628,510",
+   "value": 628510.0,
+   "page": 185,
+   "row_label": null,
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "cash",
+   "period": "current",
+   "printed": "157,468",
+   "value": 157468.0,
+   "page": 185,
+   "row_label": "Cash and cash equivalents",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "cash",
+   "period": "prior",
+   "printed": "131,803",
+   "value": 131803.0,
+   "page": 185,
+   "row_label": "Cash and cash equivalents",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "operating_cash_flow",
+   "period": "current",
+   "printed": "302,317",
+   "value": 302317.0,
+   "page": 188,
+   "row_label": "Net cash flow from operating activities",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "operating_cash_flow",
+   "period": "prior",
+   "printed": "306,373",
+   "value": 306373.0,
+   "page": 188,
+   "row_label": "Net cash flow from operating activities",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "capex",
+   "period": "current",
+   "printed": "(107,775)",
+   "value": -107775.0,
+   "page": 188,
+   "row_label": "Purchase for the acquisition of intangible assets and property, plant and equipment",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "capex",
+   "period": "prior",
+   "printed": "(151,784)",
+   "value": -151784.0,
+   "page": 188,
+   "row_label": "Purchase for the acquisition of intangible assets and property, plant and equipment",
+   "grounded": true,
+   "decimals": 0
+  }
+ ],
+ "checks": [
+  {
+   "id": "grounding",
+   "name": "Every figure found on its cited page",
+   "status": "pass",
+   "detail": "All 30 figures appear on the page they cite.",
+   "fields": [],
+   "severity": "hard"
+  },
+  {
+   "id": "balance_current",
+   "name": "Assets = equity + liabilities (current year)",
+   "status": "pass",
+   "detail": "Total assets 2,142,636.0 vs 919,178.0 + 573,744.0 + 649,714.0 = 2,142,636.0 (difference 0.0, tolerance 3,214.0)",
+   "fields": [
+    "total_assets",
+    "total_equity",
+    "non_current_liabilities",
+    "current_liabilities"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "balance_prior",
+   "name": "Assets = equity + liabilities (prior year)",
+   "status": "pass",
+   "detail": "Total assets 2,134,525.0 vs 753,067.0 + 752,948.0 + 628,510.0 = 2,134,525.0 (difference 0.0, tolerance 3,201.8)",
+   "fields": [
+    "total_assets",
+    "total_equity",
+    "non_current_liabilities",
+    "current_liabilities"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "tax_current",
+   "name": "Profit before tax + tax = profit after tax (current year)",
+   "status": "pass",
+   "detail": "Profit after tax 105,696.0 vs 138,358.0 + -32,662.0 = 105,696.0 (difference 0.0, tolerance 207.5)",
+   "fields": [
+    "net_profit",
+    "profit_before_tax",
+    "income_tax"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "tax_prior",
+   "name": "Profit before tax + tax = profit after tax (prior year)",
+   "status": "pass",
+   "detail": "Profit after tax 110,750.0 vs 141,967.0 + -31,217.0 = 110,750.0 (difference 0.0, tolerance 213.0)",
+   "fields": [
+    "net_profit",
+    "profit_before_tax",
+    "income_tax"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "gross_current",
+   "name": "Revenue - cost of sales = gross profit (current year)",
+   "status": "pass",
+   "detail": "Gross profit 613,849.0 vs 2,339,288.0 + -1,725,439.0 = 613,849.0 (difference 0.0, tolerance 3,508.9)",
+   "fields": [
+    "gross_profit",
+    "revenue",
+    "cost_of_sales"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "gross_prior",
+   "name": "Revenue - cost of sales = gross profit (prior year)",
+   "status": "pass",
+   "detail": "Gross profit 600,185.0 vs 2,359,843.0 + -1,759,658.0 = 600,185.0 (difference 0.0, tolerance 3,539.8)",
+   "fields": [
+    "gross_profit",
+    "revenue",
+    "cost_of_sales"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "cash_current",
+   "name": "Cash within total assets (current year)",
+   "status": "pass",
+   "detail": "Cash 157,468.0 vs total assets 2,142,636.0.",
+   "fields": [
+    "cash",
+    "total_assets"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "cash_prior",
+   "name": "Cash within total assets (prior year)",
+   "status": "pass",
+   "detail": "Cash 131,803.0 vs total assets 2,134,525.0.",
+   "fields": [
+    "cash",
+    "total_assets"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "unit",
+   "name": "Unit matches statement headers",
+   "status": "pass",
+   "detail": "Statements say thousands; extraction says thousands.",
+   "fields": [],
+   "severity": "soft"
+  },
+  {
+   "id": "coverage",
+   "name": "Core lines present",
+   "status": "pass",
+   "detail": "All core lines extracted.",
+   "fields": [],
+   "severity": "soft"
+  },
+  {
+   "id": "yoy",
+   "name": "Plausible year-on-year revenue change",
+   "status": "pass",
+   "detail": "Revenue changed -0.9% year on year.",
+   "fields": [
+    "revenue"
+   ],
+   "severity": "soft"
+  }
+ ],
+ "attempts": [
+  {
+   "number": 1,
+   "issues": [],
+   "input_tokens": 6879,
+   "output_tokens": 13731,
+   "latency_s": 96.183956,
+   "accepted": true
+  }
+ ],
+ "created_at": "2026-12-29T14:38:20+00:00",
+ "tieout_version": "0.1.0",
+ "prompt_version": "v1"
+}

@@ -21,6 +21,7 @@ const STATEMENTS = [
 ];
 const UNIT_LABEL = { units: "", thousands: "thousand", millions: "m", billions: "bn" };
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const pointVerb = window.matchMedia("(hover: none)").matches ? "Tap" : "Hover";
 const nf1 = new Intl.NumberFormat("en-GB", { maximumFractionDigits: 1, minimumFractionDigits: 1 });
 const nf0 = new Intl.NumberFormat("en-GB", { maximumFractionDigits: 0 });
 const pct = (x, d = 0) => `${(x * 100).toFixed(d)}%`;
@@ -177,7 +178,7 @@ function renderLedger(detail) {
     }),
   );
   const flagged = rows.filter((r) => rowStatus(detail, r) === "flag").length;
-  $(".ledger-note").textContent = `Figures as printed in the report, ${unit}. ${flagged ? `${flagged} flagged for review.` : "Hover a line to see it on the page."}`;
+  $(".ledger-note").textContent = `Figures as printed in the report, ${unit}. ${flagged ? `${flagged} flagged for review.` : `${pointVerb} a line to see it on the page.`}`;
 
   const firstKey = rows.find((r) => r.current.printed)?.key || rows[0]?.key;
   setActive(detail, firstKey);

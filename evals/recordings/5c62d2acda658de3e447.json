@@ -1,0 +1,112 @@
+{
+ "key": "5c62d2acda658de3e447",
+ "cache_key": "78fe7adf1e92a64cf0b5d5bf9a65a0d85a4ecdbb62c72a7412a2529ae78b5db6|v1|attempt1",
+ "recorded_at": "2026-12-29T14:37:37+00:00",
+ "args": {
+  "company": "PALFINGER AG",
+  "currency": "EUR",
+  "figures": {
+   "net_profit": {
+    "prior": "110,750",
+    "current": "105,696",
+    "row_label": "Result after income tax",
+    "page": 183
+   },
+   "gross_profit": {
+    "page": 183,
+    "current": "613,849",
+    "prior": "600,185",
+    "row_label": "Gross profit"
+   },
+   "profit_before_tax": {
+    "page": 183,
+    "row_label": "Earnings before income tax",
+    "prior": "141,967",
+    "current": "138,358"
+   },
+   "non_current_liabilities": {
+    "prior": "752,948",
+    "page": 185,
+    "current": "573,744",
+    "row_label": null
+   },
+   "current_liabilities": {
+    "prior": "628,510",
+    "current": "649,714",
+    "row_label": null,
+    "page": 185
+   },
+   "operating_cash_flow": {
+    "row_label": "Net cash flow from operating activities",
+    "prior": "306,373",
+    "page": 188,
+    "current": "302,317"
+   },
+   "ebit": {
+    "row_label": "Earnings before interest and taxes - EBIT",
+    "prior": "185,628",
+    "page": 183,
+    "current": "174,328"
+   },
+   "income_tax": {
+    "page": 183,
+    "row_label": "Income tax",
+    "current": "(32,662)",
+    "prior": "(31,217)"
+   },
+   "revenue": {
+    "prior": "2,359,843",
+    "page": 183,
+    "row_label": "Revenue",
+    "current": "2,339,288"
+   },
+   "net_profit_parent": {
+    "prior": "100,018",
+    "row_label": "attributable to shareholders of PALFINGER AG (consolidated net profit or loss for the period)",
+    "current": "96,683",
+    "page": 183
+   },
+   "cash": {
+    "page": 185,
+    "current": "157,468",
+    "prior": "131,803",
+    "row_label": "Cash and cash equivalents"
+   },
+   "total_equity": {
+    "current": "919,178",
+    "row_label": null,
+    "prior": "753,067",
+    "page": 185
+   },
+   "cost_of_sales": {
+    "row_label": "Cost of sales",
+    "current": "(1,725,439)",
+    "page": 183,
+    "prior": "(1,759,658)"
+   },
+   "total_assets": {
+    "current": "2,142,636",
+    "page": 185,
+    "prior": "2,134,525",
+    "row_label": "Assets"
+   },
+   "capex": {
+    "current": "(107,775)",
+    "page": 188,
+    "row_label": "Purchase for the acquisition of intangible assets and property, plant and equipment",
+    "prior": "(151,784)"
+   }
+  },
+  "notes": "On the balance sheet (page 185), total equity, total non-current liabilities, and total current liabilities are printed as subtotal rows without text labels. On the cash flow statement (page 188), the line explicitly labelled 'Net cash flow from operating activities' is before interest and tax payments; the unlabelled subtotal after interest and taxes is 255,526 (2024: 228,003).",
+  "fiscal_year": "2025",
+  "unit": "thousands",
+  "prior_year": "2024"
+ },
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "usage": {
+  "input_tokens": 6879,
+  "output_tokens": 13731
+ },
+ "latency_s": 96.183956
+}

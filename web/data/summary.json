@@ -1,0 +1,180 @@
+{
+ "totals": {
+  "reports": 4,
+  "fields": 120,
+  "correct": 120,
+  "accuracy": 1.0,
+  "gold_values": 116,
+  "correct_values": 116,
+  "value_accuracy": 1.0,
+  "hallucinated": 0,
+  "grounding_rate": 1.0,
+  "checks_passed": 46,
+  "checks_total": 46,
+  "input_tokens": 25145,
+  "output_tokens": 20462,
+  "latency_s": 232.873498400185,
+  "repaired": 0
+ },
+ "provider": "gemini",
+ "model": "gemini-3.8-flash",
+ "per_field": {
+  "revenue": {
+   "correct": 8,
+   "total": 8,
+   "label": "Revenue"
+  },
+  "cost_of_sales": {
+   "correct": 8,
+   "total": 8,
+   "label": "Cost of sales"
+  },
+  "gross_profit": {
+   "correct": 8,
+   "total": 8,
+   "label": "Gross profit"
+  },
+  "ebit": {
+   "correct": 8,
+   "total": 8,
+   "label": "Operating profit (EBIT)"
+  },
+  "profit_before_tax": {
+   "correct": 8,
+   "total": 8,
+   "label": "Profit before tax"
+  },
+  "income_tax": {
+   "correct": 8,
+   "total": 8,
+   "label": "Income tax"
+  },
+  "net_profit": {
+   "correct": 8,
+   "total": 8,
+   "label": "Profit after tax"
+  },
+  "net_profit_parent": {
+   "correct": 8,
+   "total": 8,
+   "label": "Profit attributable to shareholders"
+  },
+  "total_assets": {
+   "correct": 8,
+   "total": 8,
+   "label": "Total assets"
+  },
+  "total_equity": {
+   "correct": 8,
+   "total": 8,
+   "label": "Total equity"
+  },
+  "non_current_liabilities": {
+   "correct": 8,
+   "total": 8,
+   "label": "Non-current liabilities"
+  },
+  "current_liabilities": {
+   "correct": 8,
+   "total": 8,
+   "label": "Current liabilities"
+  },
+  "cash": {
+   "correct": 8,
+   "total": 8,
+   "label": "Cash and cash equivalents"
+  },
+  "operating_cash_flow": {
+   "correct": 8,
+   "total": 8,
+   "label": "Cash flow from operating activities"
+  },
+  "capex": {
+   "correct": 8,
+   "total": 8,
+   "label": "Capital expenditure"
+  }
+ },
+ "reports": [
+  {
+   "slug": "wienerberger-2025",
+   "company": "Wienerberger AG",
+   "short": "Wienerberger",
+   "sector": "Building materials",
+   "fiscal_year": "2025",
+   "unit": "millions",
+   "total_pages": 245,
+   "pages_sent": 3,
+   "attempts": 1,
+   "latency_s": 77.1503555001691,
+   "accuracy": 1.0,
+   "correct": 30,
+   "total": 30,
+   "exact": 30,
+   "gold_values": 30,
+   "grounding_rate": 1.0,
+   "checks_passed": 12,
+   "checks_total": 12
+  },
+  {
+   "slug": "andritz-2025",
+   "company": "ANDRITZ AG",
+   "short": "ANDRITZ",
+   "sector": "Industrial machinery",
+   "fiscal_year": "2025",
+   "unit": "millions",
+   "total_pages": 159,
+   "pages_sent": 3,
+   "attempts": 1,
+   "latency_s": 23.336570899933577,
+   "accuracy": 1.0,
+   "correct": 30,
+   "total": 30,
+   "exact": 26,
+   "gold_values": 26,
+   "grounding_rate": 1.0,
+   "checks_passed": 10,
+   "checks_total": 10
+  },
+  {
+   "slug": "lenzing-2025",
+   "company": "Lenzing AG",
+   "short": "Lenzing",
+   "sector": "Fibres",
+   "fiscal_year": "2025",
+   "unit": "thousands",
+   "total_pages": 293,
+   "pages_sent": 3,
+   "attempts": 1,
+   "latency_s": 36.202616000082344,
+   "accuracy": 1.0,
+   "correct": 30,
+   "total": 30,
+   "exact": 30,
+   "gold_values": 30,
+   "grounding_rate": 1.0,
+   "checks_passed": 12,
+   "checks_total": 12
+  },
+  {
+   "slug": "palfinger-2025",
+   "company": "PALFINGER AG",
+   "short": "PALFINGER",
+   "sector": "Lifting solutions",
+   "fiscal_year": "2025",
+   "unit": "thousands",
+   "total_pages": 286,
+   "pages_sent": 3,
+   "attempts": 1,
+   "latency_s": 96.183956,
+   "accuracy": 1.0,
+   "correct": 30,
+   "total": 30,
+   "exact": 30,
+   "gold_values": 30,
+   "grounding_rate": 1.0,
+   "checks_passed": 12,
+   "checks_total": 12
+  }
+ ]
+}

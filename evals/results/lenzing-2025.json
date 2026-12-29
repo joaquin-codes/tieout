@@ -1,0 +1,604 @@
+{
+ "source": {
+  "name": "lenzing-2025.pdf",
+  "sha256": "a73cfd95bb07c03d2718561ab4bb78a5daa112bae6b344821825231101eb6066",
+  "total_pages": 293
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-latest",
+ "model_version": "gemini-3.8-flash",
+ "locations": [
+  {
+   "statement": "income",
+   "pages": [
+    199
+   ],
+   "score": 10.0,
+   "reasons": [
+    "title \"consolidated income statement\" at top of page",
+    "10/10 typical line items",
+    "80% of lines are rows of figures"
+   ],
+   "runners_up": []
+  },
+  {
+   "statement": "balance",
+   "pages": [
+    201
+   ],
+   "score": 10.358,
+   "reasons": [
+    "title \"consolidated statement of financial position\" at top of page",
+    "10/10 typical line items",
+    "94% of lines are rows of figures"
+   ],
+   "runners_up": []
+  },
+  {
+   "statement": "cashflow",
+   "pages": [
+    203
+   ],
+   "score": 7.963,
+   "reasons": [
+    "title \"consolidated statement of cash flows\" at top of page",
+    "8/10 typical line items",
+    "87% of lines are rows of figures"
+   ],
+   "runners_up": []
+  }
+ ],
+ "pages_sent": [
+  199,
+  201,
+  203
+ ],
+ "decimal": ".",
+ "extraction": {
+  "company": "Lenzing Group",
+  "fiscal_year": "2025",
+  "prior_year": "2024",
+  "currency": "EUR",
+  "unit": "thousands",
+  "figures": {
+   "revenue": {
+    "row_label": "Revenue",
+    "page": 199,
+    "current": "2,602,432",
+    "prior": "2,663,898"
+   },
+   "cost_of_sales": {
+    "row_label": "Cost of sales",
+    "page": 199,
+    "current": "(2,264,056)",
+    "prior": "(2,155,843)"
+   },
+   "gross_profit": {
+    "row_label": "Gross profit",
+    "page": 199,
+    "current": "338,377",
+    "prior": "508,055"
+   },
+   "ebit": {
+    "row_label": "Earnings before interest and tax (EBIT)1",
+    "page": 199,
+    "current": "17,600",
+    "prior": "88,503"
+   },
+   "profit_before_tax": {
+    "row_label": "Earnings before tax (EBT)",
+    "page": 199,
+    "current": "(122,485)",
+    "prior": "(42,005)"
+   },
+   "income_tax": {
+    "row_label": "Income tax expense",
+    "page": 199,
+    "current": "(12,728)",
+    "prior": "(96,273)"
+   },
+   "net_profit": {
+    "row_label": "Net profit/loss after tax",
+    "page": 199,
+    "current": "(135,212)",
+    "prior": "(138,278)"
+   },
+   "net_profit_parent": {
+    "row_label": "Shareholders of Lenzing AG",
+    "page": 199,
+    "current": "(210,306)",
+    "prior": "(156,601)"
+   },
+   "total_assets": {
+    "row_label": "Total assets",
+    "page": 201,
+    "current": "4,609,409",
+    "prior": "4,976,782"
+   },
+   "total_equity": {
+    "row_label": "Equity",
+    "page": 201,
+    "current": "1,305,342",
+    "prior": "1,652,001"
+   },
+   "non_current_liabilities": {
+    "row_label": "Non-current liabilities",
+    "page": 201,
+    "current": "2,105,417",
+    "prior": "2,238,983"
+   },
+   "current_liabilities": {
+    "row_label": "Current liabilities",
+    "page": 201,
+    "current": "1,198,651",
+    "prior": "1,085,797"
+   },
+   "cash": {
+    "row_label": "Cash and cash equivalents",
+    "page": 201,
+    "current": "675,007",
+    "prior": "442,297"
+   },
+   "operating_cash_flow": {
+    "row_label": "Cash flow from operating activities",
+    "page": 203,
+    "current": "419,745",
+    "prior": "395,048"
+   },
+   "capex": {
+    "row_label": "– Acquisition of intangible assets, property, plant and equipment, and biological assets",
+    "page": 203,
+    "current": "(141,083)",
+    "prior": "(153,761)"
+   }
+  },
+  "notes": null
+ },
+ "figures": [
+  {
+   "field": "revenue",
+   "period": "current",
+   "printed": "2,602,432",
+   "value": 2602432.0,
+   "page": 199,
+   "row_label": "Revenue",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "revenue",
+   "period": "prior",
+   "printed": "2,663,898",
+   "value": 2663898.0,
+   "page": 199,
+   "row_label": "Revenue",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "cost_of_sales",
+   "period": "current",
+   "printed": "(2,264,056)",
+   "value": -2264056.0,
+   "page": 199,
+   "row_label": "Cost of sales",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "cost_of_sales",
+   "period": "prior",
+   "printed": "(2,155,843)",
+   "value": -2155843.0,
+   "page": 199,
+   "row_label": "Cost of sales",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "gross_profit",
+   "period": "current",
+   "printed": "338,377",
+   "value": 338377.0,
+   "page": 199,
+   "row_label": "Gross profit",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "gross_profit",
+   "period": "prior",
+   "printed": "508,055",
+   "value": 508055.0,
+   "page": 199,
+   "row_label": "Gross profit",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "ebit",
+   "period": "current",
+   "printed": "17,600",
+   "value": 17600.0,
+   "page": 199,
+   "row_label": "Earnings before interest and tax (EBIT)1",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "ebit",
+   "period": "prior",
+   "printed": "88,503",
+   "value": 88503.0,
+   "page": 199,
+   "row_label": "Earnings before interest and tax (EBIT)1",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "profit_before_tax",
+   "period": "current",
+   "printed": "(122,485)",
+   "value": -122485.0,
+   "page": 199,
+   "row_label": "Earnings before tax (EBT)",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "profit_before_tax",
+   "period": "prior",
+   "printed": "(42,005)",
+   "value": -42005.0,
+   "page": 199,
+   "row_label": "Earnings before tax (EBT)",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "income_tax",
+   "period": "current",
+   "printed": "(12,728)",
+   "value": -12728.0,
+   "page": 199,
+   "row_label": "Income tax expense",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "income_tax",
+   "period": "prior",
+   "printed": "(96,273)",
+   "value": -96273.0,
+   "page": 199,
+   "row_label": "Income tax expense",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "net_profit",
+   "period": "current",
+   "printed": "(135,212)",
+   "value": -135212.0,
+   "page": 199,
+   "row_label": "Net profit/loss after tax",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "net_profit",
+   "period": "prior",
+   "printed": "(138,278)",
+   "value": -138278.0,
+   "page": 199,
+   "row_label": "Net profit/loss after tax",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "net_profit_parent",
+   "period": "current",
+   "printed": "(210,306)",
+   "value": -210306.0,
+   "page": 199,
+   "row_label": "Shareholders of Lenzing AG",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "net_profit_parent",
+   "period": "prior",
+   "printed": "(156,601)",
+   "value": -156601.0,
+   "page": 199,
+   "row_label": "Shareholders of Lenzing AG",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "total_assets",
+   "period": "current",
+   "printed": "4,609,409",
+   "value": 4609409.0,
+   "page": 201,
+   "row_label": "Total assets",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "total_assets",
+   "period": "prior",
+   "printed": "4,976,782",
+   "value": 4976782.0,
+   "page": 201,
+   "row_label": "Total assets",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "total_equity",
+   "period": "current",
+   "printed": "1,305,342",
+   "value": 1305342.0,
+   "page": 201,
+   "row_label": "Equity",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "total_equity",
+   "period": "prior",
+   "printed": "1,652,001",
+   "value": 1652001.0,
+   "page": 201,
+   "row_label": "Equity",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "non_current_liabilities",
+   "period": "current",
+   "printed": "2,105,417",
+   "value": 2105417.0,
+   "page": 201,
+   "row_label": "Non-current liabilities",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "non_current_liabilities",
+   "period": "prior",
+   "printed": "2,238,983",
+   "value": 2238983.0,
+   "page": 201,
+   "row_label": "Non-current liabilities",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "current_liabilities",
+   "period": "current",
+   "printed": "1,198,651",
+   "value": 1198651.0,
+   "page": 201,
+   "row_label": "Current liabilities",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "current_liabilities",
+   "period": "prior",
+   "printed": "1,085,797",
+   "value": 1085797.0,
+   "page": 201,
+   "row_label": "Current liabilities",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "cash",
+   "period": "current",
+   "printed": "675,007",
+   "value": 675007.0,
+   "page": 201,
+   "row_label": "Cash and cash equivalents",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "cash",
+   "period": "prior",
+   "printed": "442,297",
+   "value": 442297.0,
+   "page": 201,
+   "row_label": "Cash and cash equivalents",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "operating_cash_flow",
+   "period": "current",
+   "printed": "419,745",
+   "value": 419745.0,
+   "page": 203,
+   "row_label": "Cash flow from operating activities",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "operating_cash_flow",
+   "period": "prior",
+   "printed": "395,048",
+   "value": 395048.0,
+   "page": 203,
+   "row_label": "Cash flow from operating activities",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "capex",
+   "period": "current",
+   "printed": "(141,083)",
+   "value": -141083.0,
+   "page": 203,
+   "row_label": "– Acquisition of intangible assets, property, plant and equipment, and biological assets",
+   "grounded": true,
+   "decimals": 0
+  },
+  {
+   "field": "capex",
+   "period": "prior",
+   "printed": "(153,761)",
+   "value": -153761.0,
+   "page": 203,
+   "row_label": "– Acquisition of intangible assets, property, plant and equipment, and biological assets",
+   "grounded": true,
+   "decimals": 0
+  }
+ ],
+ "checks": [
+  {
+   "id": "grounding",
+   "name": "Every figure found on its cited page",
+   "status": "pass",
+   "detail": "All 30 figures appear on the page they cite.",
+   "fields": [],
+   "severity": "hard"
+  },
+  {
+   "id": "balance_current",
+   "name": "Assets = equity + liabilities (current year)",
+   "status": "pass",
+   "detail": "Total assets 4,609,409.0 vs 1,305,342.0 + 2,105,417.0 + 1,198,651.0 = 4,609,410.0 (difference 1.0, tolerance 6,914.1)",
+   "fields": [
+    "total_assets",
+    "total_equity",
+    "non_current_liabilities",
+    "current_liabilities"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "balance_prior",
+   "name": "Assets = equity + liabilities (prior year)",
+   "status": "pass",
+   "detail": "Total assets 4,976,782.0 vs 1,652,001.0 + 2,238,983.0 + 1,085,797.0 = 4,976,781.0 (difference 1.0, tolerance 7,465.2)",
+   "fields": [
+    "total_assets",
+    "total_equity",
+    "non_current_liabilities",
+    "current_liabilities"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "tax_current",
+   "name": "Profit before tax + tax = profit after tax (current year)",
+   "status": "pass",
+   "detail": "Profit after tax -135,212.0 vs -122,485.0 + -12,728.0 = -135,213.0 (difference 1.0, tolerance 202.8)",
+   "fields": [
+    "net_profit",
+    "profit_before_tax",
+    "income_tax"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "tax_prior",
+   "name": "Profit before tax + tax = profit after tax (prior year)",
+   "status": "pass",
+   "detail": "Profit after tax -138,278.0 vs -42,005.0 + -96,273.0 = -138,278.0 (difference 0.0, tolerance 207.4)",
+   "fields": [
+    "net_profit",
+    "profit_before_tax",
+    "income_tax"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "gross_current",
+   "name": "Revenue - cost of sales = gross profit (current year)",
+   "status": "pass",
+   "detail": "Gross profit 338,377.0 vs 2,602,432.0 + -2,264,056.0 = 338,376.0 (difference 1.0, tolerance 3,903.6)",
+   "fields": [
+    "gross_profit",
+    "revenue",
+    "cost_of_sales"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "gross_prior",
+   "name": "Revenue - cost of sales = gross profit (prior year)",
+   "status": "pass",
+   "detail": "Gross profit 508,055.0 vs 2,663,898.0 + -2,155,843.0 = 508,055.0 (difference 0.0, tolerance 3,995.8)",
+   "fields": [
+    "gross_profit",
+    "revenue",
+    "cost_of_sales"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "cash_current",
+   "name": "Cash within total assets (current year)",
+   "status": "pass",
+   "detail": "Cash 675,007.0 vs total assets 4,609,409.0.",
+   "fields": [
+    "cash",
+    "total_assets"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "cash_prior",
+   "name": "Cash within total assets (prior year)",
+   "status": "pass",
+   "detail": "Cash 442,297.0 vs total assets 4,976,782.0.",
+   "fields": [
+    "cash",
+    "total_assets"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "unit",
+   "name": "Unit matches statement headers",
+   "status": "pass",
+   "detail": "Statements say thousands; extraction says thousands.",
+   "fields": [],
+   "severity": "soft"
+  },
+  {
+   "id": "coverage",
+   "name": "Core lines present",
+   "status": "pass",
+   "detail": "All core lines extracted.",
+   "fields": [],
+   "severity": "soft"
+  },
+  {
+   "id": "yoy",
+   "name": "Plausible year-on-year revenue change",
+   "status": "pass",
+   "detail": "Revenue changed -2.3% year on year.",
+   "fields": [
+    "revenue"
+   ],
+   "severity": "soft"
+  }
+ ],
+ "attempts": [
+  {
+   "number": 1,
+   "issues": [],
+   "input_tokens": 6781,
+   "output_tokens": 2559,
+   "latency_s": 36.202616000082344,
+   "accepted": true
+  }
+ ],
+ "created_at": "2026-12-29T14:38:20+00:00",
+ "tieout_version": "0.1.0",
+ "prompt_version": "v1"
+}

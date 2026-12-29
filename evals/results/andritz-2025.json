@@ -1,0 +1,604 @@
+{
+ "source": {
+  "name": "andritz-2025.pdf",
+  "sha256": "3e924c6d1446267f256593fefa36a56c7006424a29763dcf688bd898be9c7e52",
+  "total_pages": 159
+ },
+ "provider": "gemini",
+ "model": "gemini-flash-latest",
+ "model_version": "gemini-3.8-flash",
+ "locations": [
+  {
+   "statement": "income",
+   "pages": [
+    44
+   ],
+   "score": 8.083,
+   "reasons": [
+    "title \"consolidated income statement\" at top of page",
+    "5/10 typical line items",
+    "83% of lines are rows of figures"
+   ],
+   "runners_up": []
+  },
+  {
+   "statement": "balance",
+   "pages": [
+    46
+   ],
+   "score": 9.827,
+   "reasons": [
+    "title \"consolidated statement of financial position\" at top of page",
+    "9/10 typical line items",
+    "89% of lines are rows of figures"
+   ],
+   "runners_up": []
+  },
+  {
+   "statement": "cashflow",
+   "pages": [
+    47
+   ],
+   "score": 9.759,
+   "reasons": [
+    "title \"consolidated statement of cash flows\" at top of page",
+    "9/10 typical line items",
+    "86% of lines are rows of figures"
+   ],
+   "runners_up": []
+  }
+ ],
+ "pages_sent": [
+  44,
+  46,
+  47
+ ],
+ "decimal": ".",
+ "extraction": {
+  "company": "ANDRITZ",
+  "fiscal_year": "2025",
+  "prior_year": "2024",
+  "currency": "EUR",
+  "unit": "millions",
+  "figures": {
+   "revenue": {
+    "row_label": "Revenue",
+    "page": 44,
+    "current": "7,883.1",
+    "prior": "8,313.7"
+   },
+   "cost_of_sales": {
+    "row_label": null,
+    "page": null,
+    "current": null,
+    "prior": null
+   },
+   "gross_profit": {
+    "row_label": null,
+    "page": null,
+    "current": null,
+    "prior": null
+   },
+   "ebit": {
+    "row_label": "Earnings Before Interest and Taxes (EBIT)",
+    "page": 44,
+    "current": "582.8",
+    "prior": "661.9"
+   },
+   "profit_before_tax": {
+    "row_label": "Earnings Before Taxes (EBT)",
+    "page": 44,
+    "current": "599.3",
+    "prior": "646.5"
+   },
+   "income_tax": {
+    "row_label": "Income taxes",
+    "page": 44,
+    "current": "-142.2",
+    "prior": "-150.0"
+   },
+   "net_profit": {
+    "row_label": "NET INCOME",
+    "page": 44,
+    "current": "457.1",
+    "prior": "496.5"
+   },
+   "net_profit_parent": {
+    "row_label": "Net income attributable to owners of the parent",
+    "page": 44,
+    "current": "456.3",
+    "prior": "496.5"
+   },
+   "total_assets": {
+    "row_label": "TOTAL ASSETS",
+    "page": 46,
+    "current": "8,610.1",
+    "prior": "8,163.0"
+   },
+   "total_equity": {
+    "row_label": "Total equity",
+    "page": 46,
+    "current": "2,455.8",
+    "prior": "2,280.0"
+   },
+   "non_current_liabilities": {
+    "row_label": "Non-current liabilities",
+    "page": 46,
+    "current": "1,266.6",
+    "prior": "1,188.5"
+   },
+   "current_liabilities": {
+    "row_label": "Current liabilities",
+    "page": 46,
+    "current": "4,887.7",
+    "prior": "4,694.5"
+   },
+   "cash": {
+    "row_label": "Cash and cash equivalents",
+    "page": 46,
+    "current": "911.6",
+    "prior": "1,164.6"
+   },
+   "operating_cash_flow": {
+    "row_label": "CASH FLOW FROM OPERATING ACTIVITIES",
+    "page": 47,
+    "current": "652.7",
+    "prior": "636.5"
+   },
+   "capex": {
+    "row_label": "Payments made for property, plant, and equipment and intangible assets",
+    "page": 47,
+    "current": "-198.1",
+    "prior": "-179.5"
+   }
+  },
+  "notes": "The consolidated income statement uses the nature-of-expense method; cost of sales and gross profit are not presented."
+ },
+ "figures": [
+  {
+   "field": "revenue",
+   "period": "current",
+   "printed": "7,883.1",
+   "value": 7883.1,
+   "page": 44,
+   "row_label": "Revenue",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "revenue",
+   "period": "prior",
+   "printed": "8,313.7",
+   "value": 8313.7,
+   "page": 44,
+   "row_label": "Revenue",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "cost_of_sales",
+   "period": "current",
+   "printed": null,
+   "value": null,
+   "page": null,
+   "row_label": null,
+   "grounded": null,
+   "decimals": 0
+  },
+  {
+   "field": "cost_of_sales",
+   "period": "prior",
+   "printed": null,
+   "value": null,
+   "page": null,
+   "row_label": null,
+   "grounded": null,
+   "decimals": 0
+  },
+  {
+   "field": "gross_profit",
+   "period": "current",
+   "printed": null,
+   "value": null,
+   "page": null,
+   "row_label": null,
+   "grounded": null,
+   "decimals": 0
+  },
+  {
+   "field": "gross_profit",
+   "period": "prior",
+   "printed": null,
+   "value": null,
+   "page": null,
+   "row_label": null,
+   "grounded": null,
+   "decimals": 0
+  },
+  {
+   "field": "ebit",
+   "period": "current",
+   "printed": "582.8",
+   "value": 582.8,
+   "page": 44,
+   "row_label": "Earnings Before Interest and Taxes (EBIT)",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "ebit",
+   "period": "prior",
+   "printed": "661.9",
+   "value": 661.9,
+   "page": 44,
+   "row_label": "Earnings Before Interest and Taxes (EBIT)",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "profit_before_tax",
+   "period": "current",
+   "printed": "599.3",
+   "value": 599.3,
+   "page": 44,
+   "row_label": "Earnings Before Taxes (EBT)",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "profit_before_tax",
+   "period": "prior",
+   "printed": "646.5",
+   "value": 646.5,
+   "page": 44,
+   "row_label": "Earnings Before Taxes (EBT)",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "income_tax",
+   "period": "current",
+   "printed": "-142.2",
+   "value": -142.2,
+   "page": 44,
+   "row_label": "Income taxes",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "income_tax",
+   "period": "prior",
+   "printed": "-150.0",
+   "value": -150.0,
+   "page": 44,
+   "row_label": "Income taxes",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "net_profit",
+   "period": "current",
+   "printed": "457.1",
+   "value": 457.1,
+   "page": 44,
+   "row_label": "NET INCOME",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "net_profit",
+   "period": "prior",
+   "printed": "496.5",
+   "value": 496.5,
+   "page": 44,
+   "row_label": "NET INCOME",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "net_profit_parent",
+   "period": "current",
+   "printed": "456.3",
+   "value": 456.3,
+   "page": 44,
+   "row_label": "Net income attributable to owners of the parent",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "net_profit_parent",
+   "period": "prior",
+   "printed": "496.5",
+   "value": 496.5,
+   "page": 44,
+   "row_label": "Net income attributable to owners of the parent",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "total_assets",
+   "period": "current",
+   "printed": "8,610.1",
+   "value": 8610.1,
+   "page": 46,
+   "row_label": "TOTAL ASSETS",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "total_assets",
+   "period": "prior",
+   "printed": "8,163.0",
+   "value": 8163.0,
+   "page": 46,
+   "row_label": "TOTAL ASSETS",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "total_equity",
+   "period": "current",
+   "printed": "2,455.8",
+   "value": 2455.8,
+   "page": 46,
+   "row_label": "Total equity",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "total_equity",
+   "period": "prior",
+   "printed": "2,280.0",
+   "value": 2280.0,
+   "page": 46,
+   "row_label": "Total equity",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "non_current_liabilities",
+   "period": "current",
+   "printed": "1,266.6",
+   "value": 1266.6,
+   "page": 46,
+   "row_label": "Non-current liabilities",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "non_current_liabilities",
+   "period": "prior",
+   "printed": "1,188.5",
+   "value": 1188.5,
+   "page": 46,
+   "row_label": "Non-current liabilities",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "current_liabilities",
+   "period": "current",
+   "printed": "4,887.7",
+   "value": 4887.7,
+   "page": 46,
+   "row_label": "Current liabilities",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "current_liabilities",
+   "period": "prior",
+   "printed": "4,694.5",
+   "value": 4694.5,
+   "page": 46,
+   "row_label": "Current liabilities",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "cash",
+   "period": "current",
+   "printed": "911.6",
+   "value": 911.6,
+   "page": 46,
+   "row_label": "Cash and cash equivalents",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "cash",
+   "period": "prior",
+   "printed": "1,164.6",
+   "value": 1164.6,
+   "page": 46,
+   "row_label": "Cash and cash equivalents",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "operating_cash_flow",
+   "period": "current",
+   "printed": "652.7",
+   "value": 652.7,
+   "page": 47,
+   "row_label": "CASH FLOW FROM OPERATING ACTIVITIES",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "operating_cash_flow",
+   "period": "prior",
+   "printed": "636.5",
+   "value": 636.5,
+   "page": 47,
+   "row_label": "CASH FLOW FROM OPERATING ACTIVITIES",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "capex",
+   "period": "current",
+   "printed": "-198.1",
+   "value": -198.1,
+   "page": 47,
+   "row_label": "Payments made for property, plant, and equipment and intangible assets",
+   "grounded": true,
+   "decimals": 1
+  },
+  {
+   "field": "capex",
+   "period": "prior",
+   "printed": "-179.5",
+   "value": -179.5,
+   "page": 47,
+   "row_label": "Payments made for property, plant, and equipment and intangible assets",
+   "grounded": true,
+   "decimals": 1
+  }
+ ],
+ "checks": [
+  {
+   "id": "grounding",
+   "name": "Every figure found on its cited page",
+   "status": "pass",
+   "detail": "All 26 figures appear on the page they cite.",
+   "fields": [],
+   "severity": "hard"
+  },
+  {
+   "id": "balance_current",
+   "name": "Assets = equity + liabilities (current year)",
+   "status": "pass",
+   "detail": "Total assets 8,610.1 vs 2,455.8 + 1,266.6 + 4,887.7 = 8,610.1 (difference 0.0, tolerance 12.9)",
+   "fields": [
+    "total_assets",
+    "total_equity",
+    "non_current_liabilities",
+    "current_liabilities"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "balance_prior",
+   "name": "Assets = equity + liabilities (prior year)",
+   "status": "pass",
+   "detail": "Total assets 8,163.0 vs 2,280.0 + 1,188.5 + 4,694.5 = 8,163.0 (difference 0.0, tolerance 12.2)",
+   "fields": [
+    "total_assets",
+    "total_equity",
+    "non_current_liabilities",
+    "current_liabilities"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "tax_current",
+   "name": "Profit before tax + tax = profit after tax (current year)",
+   "status": "pass",
+   "detail": "Profit after tax 457.1 vs 599.3 + -142.2 = 457.1 (difference 0.0, tolerance 0.9)",
+   "fields": [
+    "net_profit",
+    "profit_before_tax",
+    "income_tax"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "tax_prior",
+   "name": "Profit before tax + tax = profit after tax (prior year)",
+   "status": "pass",
+   "detail": "Profit after tax 496.5 vs 646.5 + -150.0 = 496.5 (difference 0.0, tolerance 1.0)",
+   "fields": [
+    "net_profit",
+    "profit_before_tax",
+    "income_tax"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "gross_current",
+   "name": "Revenue - cost of sales = gross profit (current year)",
+   "status": "skip",
+   "detail": "Not enough lines to check (missing: gross_profit, cost_of_sales).",
+   "fields": [
+    "gross_profit",
+    "revenue",
+    "cost_of_sales"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "gross_prior",
+   "name": "Revenue - cost of sales = gross profit (prior year)",
+   "status": "skip",
+   "detail": "Not enough lines to check (missing: gross_profit, cost_of_sales).",
+   "fields": [
+    "gross_profit",
+    "revenue",
+    "cost_of_sales"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "cash_current",
+   "name": "Cash within total assets (current year)",
+   "status": "pass",
+   "detail": "Cash 911.6 vs total assets 8,610.1.",
+   "fields": [
+    "cash",
+    "total_assets"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "cash_prior",
+   "name": "Cash within total assets (prior year)",
+   "status": "pass",
+   "detail": "Cash 1,164.6 vs total assets 8,163.0.",
+   "fields": [
+    "cash",
+    "total_assets"
+   ],
+   "severity": "hard"
+  },
+  {
+   "id": "unit",
+   "name": "Unit matches statement headers",
+   "status": "pass",
+   "detail": "Statements say millions; extraction says millions.",
+   "fields": [],
+   "severity": "soft"
+  },
+  {
+   "id": "coverage",
+   "name": "Core lines present",
+   "status": "pass",
+   "detail": "All core lines extracted.",
+   "fields": [],
+   "severity": "soft"
+  },
+  {
+   "id": "yoy",
+   "name": "Plausible year-on-year revenue change",
+   "status": "pass",
+   "detail": "Revenue changed -5.2% year on year.",
+   "fields": [
+    "revenue"
+   ],
+   "severity": "soft"
+  }
+ ],
+ "attempts": [
+  {
+   "number": 1,
+   "issues": [],
+   "input_tokens": 6154,
+   "output_tokens": 2226,
+   "latency_s": 23.336570899933577,
+   "accepted": true
+  }
+ ],
+ "created_at": "2026-12-29T14:38:20+00:00",
+ "tieout_version": "0.1.0",
+ "prompt_version": "v1"
+}

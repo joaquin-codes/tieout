@@ -99,7 +99,9 @@ def build_site_data(results_dir: str | Path, cache_dir: str | Path, manifest: st
     comps = results_dir / "peer-snapshot.xlsx"
     if comps.exists():
         shutil.copy2(comps, downloads / "tieout-peer-snapshot.xlsx")
-    site_summary = {"totals": summary["totals"], "provider": summary["provider"], "model": summary["model"],
+    served = sorted({json.loads((results_dir / f"{r['slug']}.json").read_text("utf-8"))["model_version"] for r in index})
+    site_summary = {"totals": summary["totals"], "provider": summary["provider"],
+                    "model": ", ".join(served) or summary["model"],
                     "per_field": summary["per_field"], "reports": index}
     out = data_dir / "summary.json"
     out.write_text(json.dumps(site_summary, ensure_ascii=False, indent=1), "utf-8")
